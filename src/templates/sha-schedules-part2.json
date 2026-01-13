@@ -1,0 +1,149 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "section": "schedules_4_to_6",
+  "schedules": [
+    {
+      "id": "schedule_4",
+      "number": 4,
+      "title": "ANTI-DILUTION FORMULA",
+      "type": "content",
+      "isConditional": true,
+      "conditionalOn": "has_anti_dilution",
+      "content": {
+        "formula": {
+          "title": "The adjusted conversion price is calculated as:",
+          "expression": "Adjusted Conversion Price = Old Price × (A + B) ÷ (A + C)",
+          "variables": [
+            { "symbol": "A", "definition": "number of Shares outstanding on an as-converted basis before the Down Round" },
+            { "symbol": "B", "definition": "total consideration received in the Down Round ÷ Old Price" },
+            { "symbol": "C", "definition": "number of Shares issued in the Down Round" }
+          ]
+        },
+        "fullRatchetExplanation": {
+          "title": "Full Ratchet Alternative",
+          "paragraph1": "In the event that the Company issues or sells any additional Ordinary Shares or securities convertible into Ordinary Shares (collectively, \"Additional Shares\") at a purchase price per share less than the applicable conversion price per share for the Investor's Preferred Shares (as adjusted for stock splits, stock dividends, reclassifications, reorganizations, or similar events) (the \"Down Round Price\"), then the conversion price of the Investor's Preferred Shares shall be adjusted immediately and retroactively to the Down Round Price.",
+          "paragraph2": "The Company shall issue to the Investor such additional Ordinary Shares as may be necessary to ensure that the number of Ordinary Shares issuable upon conversion of the Investor's Preferred Shares after adjustment is equal to the number of shares the Investor would have received had the original Preferred Shares been purchased at the Down Round Price."
+        }
+      }
+    },
+    {
+      "id": "schedule_5",
+      "number": 5,
+      "title": "DEED OF ADHERENCE",
+      "type": "form",
+      "content": {
+        "heading": {
+          "line1": "THIS DEED is made on the date of signing.",
+          "line2": "BY: The person whose details are set out in the signature block below (the \"New Shareholder\").",
+          "line3": "IN FAVOUR OF: The Company, the Founders, and the Investors (together the \"Continuing Parties\")."
+        },
+        "clauses": [
+          {
+            "number": "1",
+            "title": "Covenant to Adhere",
+            "content": "The New Shareholder covenants with the Continuing Parties to observe, perform and be bound by all the terms of the Shareholders' Agreement as if the New Shareholder were an original party to it."
+          },
+          {
+            "number": "2",
+            "title": "Rights and Obligations",
+            "content": "The New Shareholder agrees to assume all rights and obligations applying to Shareholders of its class of Shares."
+          },
+          {
+            "number": "3",
+            "title": "Warranties",
+            "content": "The New Shareholder warrants that:",
+            "items": [
+              "(a) it has full power and authority to enter into this Deed; and",
+              "(b) entry into this Deed does not breach any other agreement to which it is a party."
+            ]
+          },
+          {
+            "number": "4",
+            "title": "Governing Law",
+            "content": "This Deed is governed by English law."
+          }
+        ],
+        "signatureBlock": {
+          "executionText": "[Signatures appear on next page]",
+          "deedExecution": "This Deed is Executed and delivered as a deed by:",
+          "fields": {
+            "shareholder": [
+              { "label": "Signature", "value": "" },
+              { "label": "Name", "value": "" },
+              { "label": "For and on behalf of (if signing for a company)", "value": "" },
+              { "label": "Date", "value": "" }
+            ],
+            "witness": {
+              "preamble": "In front of me:",
+              "fields": [
+                { "label": "Signature", "value": "" },
+                { "label": "Name", "value": "" },
+                { "label": "Date", "value": "" }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "schedule_6",
+      "number": 6,
+      "title": "COMPLETION STEPS",
+      "type": "content",
+      "sections": [
+        {
+          "id": "completion_1",
+          "number": "1",
+          "title": "Company Deliverables at Completion",
+          "items": [
+            "Executed board minutes approving allotment of Shares and entry into this Agreement.",
+            "Updated statutory registers (members, PSC, allotments).",
+            "Share certificates for Investors.",
+            "Adopted Articles.",
+            "Evidence of ESOP adoption.",
+            "Disclosure letter and bundle."
+          ],
+          "conditionalItems": [
+            {
+              "item": "Evidence of ESOP adoption.",
+              "conditionalOn": "has_esop"
+            }
+          ]
+        },
+        {
+          "id": "completion_2",
+          "number": "2",
+          "title": "Founder Deliverables",
+          "items": [
+            "Executed IP assignment deeds (if applicable).",
+            "Service agreements.",
+            "Confirmation of no undisclosed liabilities or litigation.",
+            "Confirm name of Founder Directors as {founder_director_names}"
+          ]
+        },
+        {
+          "id": "completion_3",
+          "number": "3",
+          "title": "Investor Deliverables",
+          "items": [
+            "Payment of Subscription Price in cleared funds.",
+            "KYC documents.",
+            "Signed Deed of Adherence (if acquiring Shares post-Completion).",
+            "Confirm name of Investor Director(s) as {investor_director_names}"
+          ]
+        },
+        {
+          "id": "completion_4",
+          "number": "4",
+          "title": "Post-Completion Actions",
+          "items": [
+            "File SH01 at Companies House.",
+            "Update PSC register if needed.",
+            "Circulate final post-Completion cap table."
+          ]
+        }
+      ]
+    }
+  ]
+}

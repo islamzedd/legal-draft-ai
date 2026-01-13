@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "section": "signatures",
+  "signatureBlocks": {
+    "company": {
+      "id": "sig_company",
+      "title": "Executed by the Company",
+      "template": {
+        "heading": "For and on behalf of {company_name}",
+        "fields": [
+          { "label": "Signature", "value": "" },
+          { "label": "Name", "value": "" },
+          { "label": "Title", "value": "" },
+          { "label": "Date", "value": "" }
+        ]
+      }
+    },
+    "founders": {
+      "id": "sig_founders",
+      "title": "Executed by the Founders",
+      "isDynamic": true,
+      "loopKey": "founders",
+      "template": {
+        "heading": "Founder",
+        "fields": [
+          { "label": "Signature", "value": "" },
+          { "label": "Name", "placeholder": "{founder_name}" },
+          { "label": "Date", "value": "" }
+        ]
+      },
+      "closingNote": "(Insert additional Founder signature blocks as required.)"
+    },
+    "investors": {
+      "id": "sig_investors",
+      "title": "Executed by the Investors",
+      "isDynamic": true,
+      "loopKey": "investors",
+      "template": {
+        "heading": "Investor",
+        "fields": [
+          { "label": "Signature", "value": "" },
+          { "label": "Name", "placeholder": "{investor_name}" },
+          { "label": "For and on behalf of (if for a company)", "placeholder": "{investor_company}" },
+          { "label": "Date", "value": "" }
+        ]
+      }
+    }
+  }
+}

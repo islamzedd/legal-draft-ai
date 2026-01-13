@@ -1,0 +1,8 @@
+# Templates Directory
+# 
+# This directory will contain DOCX template files.
+# Files to be created in Phase 3:
+# 
+# - sha-master.docx : Master Shareholder Agreement template
+#                     Contains placeholders, conditional sections,
+#                     and cross-reference tokens.

@@ -1,0 +1,343 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "section": "clauses_2_to_5",
+  "clauses": [
+    {
+      "id": "clause_2",
+      "number": "2",
+      "title": "SUBSCRIPTION AND ISSUE OF SHARES",
+      "subClauses": [
+        {
+          "id": "clause_2_1",
+          "number": "2.1",
+          "title": "Subscription by Investors",
+          "content": "Each Investor shall subscribe for the number and class of Shares set out opposite its name in Schedule 2 at the relevant subscription price."
+        },
+        {
+          "id": "clause_2_2",
+          "number": "2.2",
+          "title": "Completion Obligations",
+          "content": "At Completion, the Company shall:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "allot the relevant Shares to the Investors;"
+            },
+            {
+              "marker": "(b)",
+              "content": "enter the Investors in the register of members;"
+            },
+            {
+              "marker": "(c)",
+              "content": "update statutory books (members, PSC, allotments); and"
+            },
+            {
+              "marker": "(d)",
+              "content": "(if the shares are certificated) issue share certificates within 10 Business Days."
+            }
+          ]
+        },
+        {
+          "id": "clause_2_3",
+          "number": "2.3",
+          "title": "Preferred Share Rights",
+          "isConditional": true,
+          "conditionalOn": "has_preferred_shares",
+          "content": "The Preferred Shares shall have the following rights:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "{variant_clause_2_3a} liquidation preference under Clause {ref:clause_12};"
+            },
+            {
+              "marker": "(b)",
+              "content": "conversion into Ordinary Shares at any time at the election of the holder and automatically immediately prior to a Realisation Event;"
+            },
+            {
+              "marker": "(c)",
+              "content": "{variant_clause_2_3c} anti-dilution protection as set out in Clause {ref:clause_13} and Schedule 4;"
+            },
+            {
+              "marker": "(d)",
+              "content": "voting rights on an as-converted basis."
+            }
+          ]
+        },
+        {
+          "id": "clause_2_4",
+          "number": "2.4",
+          "title": "Amendments to Articles",
+          "content": "The Shareholders shall take all necessary steps to adopt and maintain Articles reflecting the terms of this Agreement."
+        }
+      ]
+    },
+    {
+      "id": "clause_3",
+      "number": "3",
+      "title": "WARRANTIES",
+      "subClauses": [
+        {
+          "id": "clause_3_1",
+          "number": "3.1",
+          "title": "Warranty Statement",
+          "content": "The Company and each Founder jointly and severally warrant that the warranties set out in Schedule 3 are true, accurate and not misleading in all material respects at the date of this Agreement and at Completion."
+        },
+        {
+          "id": "clause_3_2",
+          "number": "3.2",
+          "title": "Disclosure Letter",
+          "content": "The warranties are qualified only by matters fairly disclosed in the disclosure letter provided by the Founders."
+        },
+        {
+          "id": "clause_3_3",
+          "number": "3.3",
+          "title": "Liability and Limitations",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "Claims for general warranties must be notified within {variant_warranty_period} months of Completion."
+            },
+            {
+              "marker": "(b)",
+              "content": "Claims for tax matters must be notified within 6 years."
+            },
+            {
+              "marker": "(c)",
+              "content": "A Founder's liability is capped at the lower of the value of the Founder's shares and the annual salary of the Founder."
+            },
+            {
+              "marker": "(d)",
+              "content": "No Party shall be liable for indirect or consequential losses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clause_4",
+      "number": "4",
+      "title": "GOVERNANCE AND BOARD",
+      "subClauses": [
+        {
+          "id": "clause_4_1",
+          "number": "4.1",
+          "title": "Board Composition",
+          "content": "The Board shall comprise:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "{founder_director_count} director(s) as are proposed by the Founders (\"Founder Directors\");"
+            },
+            {
+              "marker": "(b)",
+              "content": "{investor_director_count} director(s) proposed by the Investors (\"Investor Directors\");"
+            },
+            {
+              "marker": "(c)",
+              "content": "one independent director (\"Independent Director\"), if appointed by mutual agreement of the Investor Directors and the Founder Directors.",
+              "isConditional": true,
+              "conditionalOn": "has_independent_director"
+            }
+          ],
+          "closingText": "The initial Directors are to be confirmed in writing on the date of this Agreement."
+        },
+        {
+          "id": "clause_4_2",
+          "number": "4.2",
+          "title": "Proceedings of the Board",
+          "items": [
+            {
+              "marker": "",
+              "content": "The Board shall meet at least {variant_board_meetings} times per calendar year which may be virtually by telephone including once for the AGM and to approve the following year's Business Plan and budget{variant_investor_approval}."
+            },
+            {
+              "marker": "",
+              "content": "Quorum requires: (i) at least one Founder Director and (ii) one Investor Director."
+            },
+            {
+              "marker": "",
+              "content": "Board documents shall be circulated at least 5 Business Days before meetings or shorter as agreed by the recipients."
+            }
+          ]
+        },
+        {
+          "id": "clause_4_3",
+          "number": "4.3",
+          "title": "Information Rights",
+          "content": "The Company shall provide Investors with such board papers as the appropriate Company determines including:",
+          "isVariable": true,
+          "variantKey": "information_rights",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "annual audited (if required) accounts within 120 days of the end of the financial year/when available for circulation;"
+            },
+            {
+              "marker": "(b)",
+              "content": "quarterly management accounts when available for circulation;"
+            },
+            {
+              "marker": "(c)",
+              "content": "an annual budget and business plan when available for circulation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clause_5",
+      "number": "5",
+      "title": "RESERVED MATTERS",
+      "isVariable": true,
+      "variantKey": "reserved_matters",
+      "preamble": "The Company shall not, whether directly or indirectly, take, permit, suffer or procure any of the following actions without the prior written consent of the Investor Majority, such consent not to be unreasonably withheld or delayed. For the avoidance of doubt, these Reserved Matters apply whether undertaken by the Company, any subsidiary, or any person acting on their behalf.",
+      "subClauses": [
+        {
+          "id": "clause_5_1",
+          "number": "5.1",
+          "title": "Corporate Structure and Constitutional Matters",
+          "items": [
+            {
+              "marker": "",
+              "content": "altering or amending the Articles or adopting new articles of association;"
+            },
+            {
+              "marker": "",
+              "content": "altering any rights attached to any class of Shares;"
+            }
+          ]
+        },
+        {
+          "id": "clause_5_2",
+          "number": "5.2",
+          "title": "Share Capital and Securities",
+          "items": [
+            {
+              "marker": "",
+              "content": "issuing new shares or securities convertible to shares or new classes of shares or securities other than pursuant to a Permitted Capital Raising;"
+            },
+            {
+              "marker": "",
+              "content": "redeeming, purchasing or reducing any share capital;"
+            },
+            {
+              "marker": "",
+              "content": "granting any option, warrant or right to acquire Shares, other than ESOP options or options issued pursuant to a Permitted Capital Raising."
+            }
+          ]
+        },
+        {
+          "id": "clause_5_3",
+          "number": "5.3",
+          "title": "Borrowing and Financial Commitments",
+          "items": [
+            {
+              "marker": "",
+              "content": "incurring borrowing or financial indebtedness in excess of £{borrowing_limit} individually or £{borrowing_aggregate} in aggregate other than as contemplated in the Business Plan or pursuant to a Permitted Capital Raising;"
+            },
+            {
+              "marker": "",
+              "content": "giving any guarantee, indemnity or security over Company assets in excess of £{guarantee_limit} individually or £{guarantee_aggregate} in aggregate other than as contemplated in the Business Plan or pursuant to a Permitted Capital Raising;"
+            },
+            {
+              "marker": "",
+              "content": "entering into any factoring, discounting or similar financing arrangement aggregate other than as contemplated in the Business Plan."
+            }
+          ]
+        },
+        {
+          "id": "clause_5_4",
+          "number": "5.4",
+          "title": "Business and Operations",
+          "items": [
+            {
+              "marker": "",
+              "content": "making any acquisition or disposal of assets, business, IP or shares with a value exceeding £{acquisition_threshold} other than acquisitions or disposals contemplated in the Business Plan;"
+            },
+            {
+              "marker": "",
+              "content": "changing the nature or scope of the Business as contemplated in the Business Plan;"
+            },
+            {
+              "marker": "",
+              "content": "entering into any contract outside the ordinary course of business or as contemplated in the Business Plan or involving obligations exceeding £{contract_threshold};"
+            }
+          ]
+        },
+        {
+          "id": "clause_5_5",
+          "number": "5.5",
+          "title": "Management and Employees",
+          "items": [
+            {
+              "marker": "",
+              "content": "appointing or removing any Investor Director other than for cause;"
+            },
+            {
+              "marker": "",
+              "content": "increasing the remuneration, bonus or benefits of any senior employee or director above the market rate as determined by the CEO acting reasonably;"
+            },
+            {
+              "marker": "",
+              "content": "adopting or amending any employee incentive plan other than the ESOP."
+            }
+          ]
+        },
+        {
+          "id": "clause_5_6",
+          "number": "5.6",
+          "title": "Litigation and Compliance",
+          "items": [
+            {
+              "marker": "",
+              "content": "initiating or settling any litigation or dispute where the amount in question exceeds £{litigation_threshold} or that could reasonably be expected to materially and adversely impact the Company's reputation;"
+            },
+            {
+              "marker": "",
+              "content": "admitting liability in any claim exceeding £{liability_threshold};"
+            }
+          ]
+        },
+        {
+          "id": "clause_5_7",
+          "number": "5.7",
+          "title": "IP, Assets and Technology",
+          "items": [
+            {
+              "marker": "",
+              "content": "disposing of, licensing (other than in the ordinary course of business), charging or granting any rights over material IP;"
+            },
+            {
+              "marker": "",
+              "content": "materially changing the Company's technology stack, hosting, data security or infrastructure in a way that creates material operational risk."
+            }
+          ]
+        },
+        {
+          "id": "clause_5_8",
+          "number": "5.8",
+          "title": "Other Matters",
+          "items": [
+            {
+              "marker": "",
+              "content": "increasing the annual budget other than as contemplated by the Business Plan;"
+            },
+            {
+              "marker": "",
+              "content": "declaring or paying any dividend other than as contemplated in the Business Plan or as approved by the Board;"
+            },
+            {
+              "marker": "",
+              "content": "entering into related-party transactions involving Founders, directors or connected persons;"
+            },
+            {
+              "marker": "",
+              "content": "ceasing to carry on the Business or winding up the Company."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

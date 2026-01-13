@@ -1,0 +1,132 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "section": "clauses_21_to_26",
+  "clauses": [
+    {
+      "id": "clause_21",
+      "number": "21",
+      "title": "NO PARTNERSHIP OR AGENCY",
+      "subClauses": [
+        {
+          "id": "clause_21_1",
+          "number": "21.1",
+          "content": "Nothing in this Agreement is intended to, or shall be deemed to, establish any partnership, joint venture or fiduciary relationship between any of the Parties."
+        },
+        {
+          "id": "clause_21_2",
+          "number": "21.2",
+          "content": "No Party has authority to bind any other Party except as expressly provided in this Agreement."
+        }
+      ]
+    },
+    {
+      "id": "clause_22",
+      "number": "22",
+      "title": "NOTICES",
+      "subClauses": [
+        {
+          "id": "clause_22_1",
+          "number": "22.1",
+          "content": "Any notice or other communication under this Agreement must be in writing and delivered by hand, courier or email to the address or email address last notified by the recipient."
+        },
+        {
+          "id": "clause_22_2",
+          "number": "22.2",
+          "content": "A notice is deemed received:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "if delivered by hand, at the time it is left at the recipient's address;"
+            },
+            {
+              "marker": "(b)",
+              "content": "if sent by courier, at the time recorded in the courier's proof of delivery;"
+            },
+            {
+              "marker": "(c)",
+              "content": "if sent by email, at the time of transmission unless an automatic bounce-back is received."
+            }
+          ]
+        },
+        {
+          "id": "clause_22_3",
+          "number": "22.3",
+          "content": "This Clause does not apply to service of legal proceedings, which must be served in accordance with the Civil Procedure Rules."
+        }
+      ]
+    },
+    {
+      "id": "clause_23",
+      "number": "23",
+      "title": "WAIVER",
+      "subClauses": [
+        {
+          "id": "clause_23_1",
+          "number": "23.1",
+          "content": "No failure or delay by any Party in exercising any right under this Agreement shall operate as a waiver of that right."
+        },
+        {
+          "id": "clause_23_2",
+          "number": "23.2",
+          "content": "A waiver of any right or remedy must be in writing and applies only to the specific circumstances for which it is given."
+        }
+      ]
+    },
+    {
+      "id": "clause_24",
+      "number": "24",
+      "title": "COUNTERPARTS",
+      "subClauses": [
+        {
+          "id": "clause_24_1",
+          "number": "24.1",
+          "content": "This Agreement may be executed in any number of counterparts, each of which shall constitute a duplicate original but all counterparts together constitute one agreement."
+        },
+        {
+          "id": "clause_24_2",
+          "number": "24.2",
+          "content": "Delivery of a signed counterpart by PDF or electronic signature shall be as effective as physical delivery of a signed original."
+        }
+      ]
+    },
+    {
+      "id": "clause_25",
+      "number": "25",
+      "title": "COSTS",
+      "subClauses": [
+        {
+          "id": "clause_25_1",
+          "number": "25.1",
+          "content": "Each Party shall bear its own costs incurred in connection with the negotiation, preparation and execution of this Agreement."
+        },
+        {
+          "id": "clause_25_2",
+          "number": "25.2",
+          "content": "The Company shall bear the costs of any required filings or registrations."
+        }
+      ]
+    },
+    {
+      "id": "clause_26",
+      "number": "26",
+      "title": "GOVERNING LAW & JURISDICTION",
+      "subClauses": [
+        {
+          "id": "clause_26_1",
+          "number": "26.1",
+          "content": "This Agreement and any non-contractual obligations arising out of or in connection with it shall be governed by and construed in accordance with the laws of England and Wales."
+        },
+        {
+          "id": "clause_26_2",
+          "number": "26.2",
+          "content": "Subject to Clause {ref:clause_16} (Dispute Resolution), the Parties irrevocably submit to the exclusive jurisdiction of the courts of England and Wales."
+        }
+      ]
+    }
+  ],
+  "executionClause": {
+    "text": "[signatures to be added on the next page]",
+    "closingLine": "This Agreement is executed on the date stated at the beginning of it."
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "explanations": [
+    {
+      "promptId": 25,
+      "title": "Founder 1 Cliff Period",
+      "summary": "Select the initial cliff period for founder 1's shares.",
+      "details": "The cliff is the initial period during which there is no vesting of the founder shares. It is in effect a probation period for the founders. A 12-month cliff is common, meaning that no shares vest until the founder has been with the company for at least one year.",
+      "marketNorm": "A 12-month cliff is standard practice in UK startups."
+    },
+    {
+      "promptId": 26,
+      "title": "Founder 2 Share Count",
+      "summary": "Enter the total number of ordinary shares for founder 2.",
+      "details": "This will be the total number of ordinary shares held by that founder at signing of the Shareholder Agreement. Include both existing shares and any new shares being issued as part of this transaction."
+    },
+    {
+      "promptId": 27,
+      "title": "Founder 2 Vesting Period",
+      "summary": "Select the vesting schedule for founder 2's shares.",
+      "details": "Founder shares that have not been paid for in cash by the founder have a vesting period of 2, 3 or 4 years usually with a certain percentage to vest at the end of each year. If the founder leaves before the end of the vesting period he/she only owns the shares that have vested.",
+      "marketNorm": "A 4-year vesting schedule is standard for founder shares in UK startups."
+    },
+    {
+      "promptId": 28,
+      "title": "Founder 2 Cliff Period",
+      "summary": "Select the initial cliff period for founder 2's shares.",
+      "details": "The cliff is often at 12 months meaning that in the first 12 months there is no vesting of the founder shares. It is in effect a probation period for the founders.",
+      "marketNorm": "A 12-month cliff is standard practice in UK startups."
+    },
+    {
+      "promptId": 29,
+      "title": "Investor Share Type",
+      "summary": "Select the type of shares investors are receiving.",
+      "details": "Ordinary Shares are common and they lock-in the valuation and price per share now. SAFE Notes are very common when the company is not ready to finalise the valuation. Preferred Shares are common in Series A and later rounds where institutional investors such as VCs require certain additional rights on top of the rights of Ordinary Shares or the shares issued under a SAFE Note.",
+      "marketNorm": "Preferred Shares are typical for institutional investors, while angel investors may accept Ordinary Shares."
+    },
+    {
+      "promptId": 30,
+      "title": "Price Per Share",
+      "summary": "Enter the price per share for the Preferred Shares.",
+      "details": "This will be used to calculate the correct number of Preferred Shares being issued. The price per share is determined by dividing the pre-money valuation by the total number of shares outstanding before the investment."
+    },
+    {
+      "promptId": 31,
+      "title": "Investor 1 Subscription Amount",
+      "summary": "Enter the amount being subscribed by the first investor.",
+      "details": "Insert the amount being subscribed by Investor 1. The number of shares to be issued will be calculated by dividing this amount by the price per share. This amount must be less than or equal to the total round amount.",
+      "validation": "This amount must be less than or equal to the total investment amount."
+    },
+    {
+      "promptId": 32,
+      "title": "Investor 2 Subscription Amount",
+      "summary": "Enter the amount being subscribed by the second investor.",
+      "details": "Insert the amount being subscribed by Investor 2. The number of shares to be issued will be calculated by dividing this amount by the price per share. Together with Investor 1's subscription, this must equal the total round amount.",
+      "validation": "The sum of all investor amounts must equal the total investment amount."
+    },
+    {
+      "promptId": 33,
+      "title": "Liquidation Preference",
+      "summary": "Choose the liquidation preference for Preferred Shares.",
+      "details": "The purpose of a liquidation preference is to protect investors by ensuring they receive their invested capital (or a specified multiple of it eg 1.5x or 2x) before other shareholders if the company is sold, merged, or liquidated. This clause gives investors preferential payouts ahead of ordinary shareholders like founders and employees during an exit or liquidation event, reducing their downside risk in case the business does not achieve a high valuation.",
+      "marketNorm": "1x non-participating liquidation preference is the market standard.",
+      "warnings": {
+        "aggressive": "No liquidation preference is unusual and may deter institutional investors who expect downside protection.",
+        "friendly": "Higher multiples (1.5x, 2x) significantly impact founder returns in exit scenarios and may be seen as overreaching."
+      }
+    },
+    {
+      "promptId": 34,
+      "title": "Anti-Dilution Rights",
+      "summary": "Select the anti-dilution protection for Preferred Shares.",
+      "details": "An anti-dilution clause is designed to protect investors from losing the value of their ownership when a startup issues new shares at a lower price than previous funding rounds. Its purpose is to adjust the investor's equity or reduce the impact of dilution if the company's valuation drops, ensuring that their stake in the business is maintained more fairly compared to new investors in a down round.\n\nThe most aggressive position for a Founder is to have no anti-dilution. The most aggressive for an Investor would be a full ratchet version.\n\nFull ratchet is a form of anti-dilution protection for investors that adjusts the conversion price of their preferred shares to match the lowest price at which new shares are issued during a down round. This means that if a company raises money at a lower share price than previous rounds, earlier investors receive additional shares so their ownership percentage remains as if they had originally invested at the new, lower price—regardless of how many shares are issued. This method offers maximal protection for investors but can cause significant dilution for founders and other shareholders.\n\nThe balanced approach would be to include a weighted average anti-dilution clause. Weighted average anti-dilution protection is a method that adjusts the investor's conversion price downward—but less aggressively than full ratchet—when a company issues new shares at a lower price during a down round. The adjustment reflects both the lower price and the number of new shares issued, so the investor ends up with a conversion price somewhere between their original investment price and the new lower price. Weighted average clauses can be broad-based (using all fully-diluted shares in the calculation) or narrow-based (using only issued and outstanding shares), with broad-based being more common and more favourable to founders.",
+      "marketNorm": "Broad-based weighted average anti-dilution is the market standard.",
+      "warnings": {
+        "aggressive": "Full ratchet anti-dilution can cause significant dilution to founders in a down round and is considered aggressive.",
+        "friendly": "No anti-dilution protection leaves investors fully exposed to down-round dilution."
+      }
+    },
+    {
+      "promptId": 35,
+      "title": "ESOP",
+      "summary": "Choose whether to establish an Employee Share Option Plan.",
+      "details": "A UK Employee Share Ownership Plan (ESOP) in a start-up allows employees to acquire equity in the business, usually through share options granted by the company. These plans are designed to incentivize, reward, and retain talent by aligning employee interests with company growth and future success. UK start-ups often use government-approved schemes like the Enterprise Management Incentive (EMI) for the best tax treatment, granting options with a typical vesting schedule (often four years with a one-year cliff), enabling staff to benefit financially if the company value grows or achieves a successful exit.",
+      "marketNorm": "Most startups establish an ESOP to attract and retain key employees."
+    },
+    {
+      "promptId": 36,
+      "title": "ESOP Percentage",
+      "summary": "Select the percentage of equity set aside for the ESOP.",
+      "details": "The typical size of an ESOP in UK startups is usually between 10% and 15% of the company's total equity, with 10% being the most common choice at early stages such as seed and Series A. This option pool can increase as the startup grows and hires more staff, but most UK startups set aside between 5% and 20% for employees, depending on stage and company needs.",
+      "marketNorm": "10% is the most common ESOP size at Seed and Series A stages.",
+      "warnings": {
+        "aggressive": "A 15% ESOP provides more flexibility for hiring but results in greater dilution for founders.",
+        "friendly": "A 7.5% ESOP may be insufficient if the company plans significant hiring before the next round."
+      }
+    },
+    {
+      "promptId": 37,
+      "title": "Total Board Directors",
+      "summary": "Select the number of board directors at signing.",
+      "details": "Most startups typically have between 1 and 3 board directors in their early stages, with 3 being the most common for balanced decision-making and oversight. A board of this size usually includes founders, and sometimes an investor or independent advisor for broader perspective. As the company grows and raises more capital, the board may expand to 5 members or more, but early-stage startups nearly always keep their boards small to remain agile and efficient.",
+      "marketNorm": "3 directors is typical for early-stage companies (2 founders + 1 investor)."
+    },
+    {
+      "promptId": 38,
+      "title": "Founder Directors",
+      "summary": "Select how many directors can be appointed by founders.",
+      "details": "Not every founder will always have a board seat but the most senior ones will. Ultimately the founders will wish to control the board by having a majority of the directors appointed by them. For example two founder directors plus one investor director is common for companies through Seed stages and Series A.",
+      "marketNorm": "Founders typically maintain board control at early stages with 2 out of 3 directors."
+    },
+    {
+      "promptId": 39,
+      "title": "Founder Director Names",
+      "summary": "Enter the names of the initial Founder Directors.",
+      "details": "Insert the names of the founders who will serve as directors. These individuals will be listed in Schedule 6 and will serve on the board from completion of the investment."
+    },
+    {
+      "promptId": 40,
+      "title": "Investor Directors",
+      "summary": "Select how many directors can be appointed by investors.",
+      "details": "For Seed and Series A rounds one Investor Director is usual and will be taken by the lead investor. If there are two separate lead investors that wish to have board seats then the Founders will typically seek two or three seats to control the Board. In larger companies at a later stage, independent directors may also be appointed by agreement of all other directors.",
+      "marketNorm": "One investor director is typical for Seed and Series A rounds."
+    },
+    {
+      "promptId": 41,
+      "title": "Investor Director Names",
+      "summary": "Enter the names of the initial Investor Director(s).",
+      "details": "Insert the names of the investor representatives who will serve as directors. These individuals will be listed in Schedule 6 and will serve on the board from completion of the investment."
+    },
+    {
+      "promptId": 42,
+      "title": "Independent Director",
+      "summary": "Choose whether to have an Independent Director.",
+      "details": "This is less common in Seed and Series A and more common in later rounds. An independent director is someone who is not connected to either the founders or the investors and can provide objective advice and help resolve any deadlocks between the parties.",
+      "marketNorm": "Independent directors are uncommon at early stages but may be added at Series B or later."
+    },
+    {
+      "promptId": 43,
+      "title": "Board Meeting Frequency",
+      "summary": "Select how often board meetings should be held.",
+      "details": "The number of board meetings reflects the formal occasions when directors meet to discuss company business and to approve the Company's financials or an updated business plan. Depending on the relationship of the Founders and the Investors there will likely be other less formal interactions through the year. Many start-ups have quite developed communications policies sending news updates to all investors separately to the Board.",
+      "marketNorm": "Quarterly board meetings (4 per year) are common practice."
+    },
+    {
+      "promptId": 44,
+      "title": "Investor Approval Rights",
+      "summary": "Choose whether Investor Directors have approval rights over Business Plan revisions.",
+      "details": "Your selection here will represent the extent to which the Investors will have active approval rights at the Board versus observation rights. Giving investors approval rights over the business plan means they must formally approve any material changes to strategy or budget.",
+      "marketNorm": "At early stages, investors typically have observation rights rather than approval rights.",
+      "warnings": {
+        "aggressive": "No approval rights means investors cannot block business plan changes.",
+        "friendly": "Approval rights give investors significant control over company direction."
+      }
+    },
+    {
+      "promptId": 45,
+      "title": "Information Rights",
+      "summary": "Select the level of information rights for investors.",
+      "details": "Typically, Investor Directors will expect to receive annual financial statements, quarterly management accounts and annual budget and updated business plan. Founders may also elect to keep full discretion over what is shared. The level of information rights affects how much visibility investors have into company operations and financial performance.",
+      "marketNorm": "Standard information rights (annual accounts, quarterly reports, annual budget) are typical.",
+      "warnings": {
+        "aggressive": "Minimal information rights may frustrate investors who expect regular updates.",
+        "friendly": "Extended information rights create more administrative burden for the company."
+      }
+    },
+    {
+      "promptId": 46,
+      "title": "Reserved Matters",
+      "summary": "Select the level of reserved matters requiring investor consent.",
+      "details": "The reserved matters reflect a list of significant actions taken by the Company that require the prior approval of a majority of the Investors (excluding the Founders) such as a change of business direction or the winding up of the Company. Reserved matters give investors veto rights over certain significant company decisions.",
+      "marketNorm": "Standard reserved matters covering major corporate actions are typical.",
+      "warnings": {
+        "aggressive": "No reserved matters means investors have no veto rights over major decisions.",
+        "friendly": "Extensive reserved matters can create significant friction in day-to-day operations."
+      }
+    },
+    {
+      "promptId": 47,
+      "title": "VC Amendments Clause",
+      "summary": "Choose whether to include a venture capital amendments clause.",
+      "details": "A venture capital amendment clause gives investors and founders a formal mechanism to modify or update key terms in the shareholder agreement as the Company and its fundraising evolve. The main purpose of this clause is to provide flexibility, allowing both parties to adapt contractual rights, obligations, or protections—like voting rights, governance, or share structures—if circumstances change, such as during a new funding round or strategic shift. Usually, an amendment clause sets out who needs to approve changes (for example, a majority of investors or the board), ensuring that adjustments can only be made with sufficient agreement from key stakeholders, protecting everyone's interests.",
+      "marketNorm": "Including a VC amendments clause provides flexibility for future rounds.",
+      "warnings": {
+        "aggressive": "Including this clause allows majority investors to change terms without unanimous consent.",
+        "friendly": "Excluding this clause requires unanimous consent for any changes, which can block beneficial amendments."
+      }
+    }
+  ]
+}

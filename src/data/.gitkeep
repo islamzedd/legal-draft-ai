@@ -1,0 +1,10 @@
+# Data Directory
+# 
+# This directory will contain JSON data files for the application.
+# Files to be created in Phase 2:
+# 
+# - prompts.json         : All 47 prompt definitions
+# - clauseVariants.json  : Three-tier clause variants
+# - explanations.json    : Explanatory text for each prompt
+# - validationRules.json : Validation rule definitions
+# - promptClauseMapping.json : Prompt to document location mapping

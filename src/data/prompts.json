@@ -1,0 +1,494 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "totalPrompts": 47,
+  "prompts": [
+    {
+      "id": 1,
+      "text": "Hi [User Name]. What type of contract would you like to create today?",
+      "responseType": "dropdown",
+      "options": ["Shareholder Agreement"],
+      "invertForInvestor": false,
+      "clauseRefs": ["template_selection"],
+      "required": true
+    },
+    {
+      "id": 2,
+      "text": "Ok, I'll draft you a Shareholder Agreement. I need some more details first. Which party are you drafting on behalf of Company-Founders or the Investors?",
+      "responseType": "dropdown",
+      "options": ["Company", "Founders", "Lead Investor"],
+      "invertForInvestor": false,
+      "clauseRefs": ["perspective_selection"],
+      "required": true
+    },
+    {
+      "id": 3,
+      "text": "To make this drafting process most efficient I can take one of three approaches: aggressive (fire emoji), balanced (scales emoji) or friendly (feather emoji). What would you like?",
+      "responseType": "emoji",
+      "emojiOptions": {
+        "aggressive": "🔥",
+        "balanced": "⚖️",
+        "friendly": "🪶"
+      },
+      "invertForInvestor": false,
+      "clauseRefs": ["global_stance"],
+      "required": true
+    },
+    {
+      "id": 4,
+      "text": "Great. Now let's get some details down. What is the Company name?",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["parties"],
+      "required": true
+    },
+    {
+      "id": 5,
+      "text": "Where is it incorporated?",
+      "responseType": "dropdown",
+      "options": ["England"],
+      "invertForInvestor": false,
+      "clauseRefs": ["parties"],
+      "required": true
+    },
+    {
+      "id": 6,
+      "text": "Do you want English Law to govern the contract?",
+      "responseType": "dropdown",
+      "options": ["Yes", "No"],
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_26_1", "clause_26_2"],
+      "required": true
+    },
+    {
+      "id": 7,
+      "text": "Provide registered number of [company name]",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["parties"],
+      "required": true
+    },
+    {
+      "id": 8,
+      "text": "And Address?",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["parties"],
+      "required": true
+    },
+    {
+      "id": 9,
+      "text": "What round of funding is being raised?",
+      "responseType": "dropdown",
+      "options": ["Pre-Seed", "Seed", "Series A", "Series B", "Other"],
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_1_1n", "document_naming"],
+      "required": true
+    },
+    {
+      "id": 10,
+      "text": "How much capital is being closed from investors at the date of the agreement? [automatically select GBP as currency given English company]",
+      "responseType": "number",
+      "currency": "GBP",
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_1_1n", "schedule_2"],
+      "required": true
+    },
+    {
+      "id": 11,
+      "text": "If this round is to remain open after the date of the Agreement, how much additional investor capital is being sought?",
+      "responseType": "number",
+      "currency": "GBP",
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_1_1n"],
+      "required": false
+    },
+    {
+      "id": 12,
+      "text": "How many founders are signing?",
+      "responseType": "dropdown",
+      "options": ["1", "2", "3", "4"],
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1", "signature_block"],
+      "required": true
+    },
+    {
+      "id": 13,
+      "text": "Founder 1 name",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "required": true
+    },
+    {
+      "id": 14,
+      "text": "Founder 1 address",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "required": true
+    },
+    {
+      "id": 15,
+      "text": "Founder 2 name",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "conditionalOn": { "promptId": 12, "minValue": 2 },
+      "required": false
+    },
+    {
+      "id": 16,
+      "text": "Founder 2 address",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "conditionalOn": { "promptId": 12, "minValue": 2 },
+      "required": false
+    },
+    {
+      "id": 17,
+      "text": "How many investors, excluding founders, are signing up to the Shareholder Agreement?",
+      "responseType": "dropdown",
+      "options": ["1", "2", "3", "4", "Other"],
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_2", "signature_block"],
+      "required": true
+    },
+    {
+      "id": 18,
+      "text": "Investor 1 name",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_2"],
+      "required": true
+    },
+    {
+      "id": 19,
+      "text": "Investor 1 address",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_2"],
+      "required": true
+    },
+    {
+      "id": 20,
+      "text": "Investor 2 name",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_2"],
+      "conditionalOn": { "promptId": 17, "minValue": 2 },
+      "required": false
+    },
+    {
+      "id": 21,
+      "text": "Investor 2 address",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_2"],
+      "conditionalOn": { "promptId": 17, "minValue": 2 },
+      "required": false
+    },
+    {
+      "id": 22,
+      "text": "What type of shares are founders receiving?",
+      "responseType": "dropdown",
+      "options": ["Ordinary Shares", "SAFE Notes", "Preferred Shares", "Other"],
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "required": true
+    },
+    {
+      "id": 23,
+      "text": "How many ordinary shares for founder 1",
+      "responseType": "number",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "required": true
+    },
+    {
+      "id": 24,
+      "text": "Vesting period?",
+      "responseType": "dropdown",
+      "options": ["immediate vesting", "one year", "two years", "three years", "four years"],
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "required": true
+    },
+    {
+      "id": 25,
+      "text": "Initial Cliff?",
+      "responseType": "dropdown",
+      "options": ["immediate vesting", "6 months", "one year", "15 months"],
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "required": true
+    },
+    {
+      "id": 26,
+      "text": "How many ordinary shares for founder 2",
+      "responseType": "number",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "conditionalOn": { "promptId": 12, "minValue": 2 },
+      "required": false
+    },
+    {
+      "id": 27,
+      "text": "Vesting period?",
+      "responseType": "dropdown",
+      "options": ["immediate vesting", "one year", "two years", "three years", "four years"],
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "conditionalOn": { "promptId": 12, "minValue": 2 },
+      "required": false
+    },
+    {
+      "id": 28,
+      "text": "Initial Cliff?",
+      "responseType": "dropdown",
+      "options": ["immediate vesting", "6 months", "one year", "15 months"],
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_1"],
+      "conditionalOn": { "promptId": 12, "minValue": 2 },
+      "required": false
+    },
+    {
+      "id": 29,
+      "text": "What type of shares are Investors receiving?",
+      "responseType": "dropdown",
+      "options": ["Ordinary Shares", "SAFE Notes", "Preferred Shares"],
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_1_1m", "clause_1_1o", "clause_1_1p", "clause_2_3", "clause_9_5d", "schedule_2"],
+      "required": true
+    },
+    {
+      "id": 30,
+      "text": "What is the price per share for the Preferred Shares",
+      "responseType": "number",
+      "currency": "GBP",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_2", "share_calculation"],
+      "required": true
+    },
+    {
+      "id": 31,
+      "text": "What is the total subscription amount for investor 1 in [GBP]",
+      "responseType": "number",
+      "currency": "GBP",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_2"],
+      "validation": { "maxRef": 10, "rule": "lessThanOrEqual" },
+      "required": true
+    },
+    {
+      "id": 32,
+      "text": "What is the total subscription amount for investor 2 in [GBP]",
+      "responseType": "number",
+      "currency": "GBP",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_2"],
+      "conditionalOn": { "promptId": 17, "minValue": 2 },
+      "validation": { "sumWithRef": 31, "equalsRef": 10 },
+      "required": false
+    },
+    {
+      "id": 33,
+      "text": "Do the Preferred Shares have a liquidation preference?",
+      "responseType": "emoji",
+      "emojiOptions": {
+        "aggressive": "🔥",
+        "balanced": "⚖️",
+        "friendly": "🪶"
+      },
+      "emojiLabels": {
+        "founderDraft": { "aggressive": "No preference", "balanced": "1x", "friendly": "1.5x" },
+        "investorDraft": { "aggressive": "2x", "balanced": "1.5x", "friendly": "1x" }
+      },
+      "invertForInvestor": true,
+      "clauseRefs": ["clause_2_3a", "clause_12_1", "clause_12_2", "clause_12_3", "clause_12_4"],
+      "required": true
+    },
+    {
+      "id": 34,
+      "text": "Will there be anti-dilution rights for the Preferred Shares in a down-round?",
+      "responseType": "emoji",
+      "emojiOptions": {
+        "aggressive": "🔥",
+        "balanced": "⚖️",
+        "friendly": "🪶"
+      },
+      "emojiLabels": {
+        "founderDraft": { "aggressive": "No anti-dilution", "balanced": "Weighted average (broad-based)", "friendly": "Full ratchet" },
+        "investorDraft": { "aggressive": "Full ratchet", "balanced": "Weighted average (broad-based)", "friendly": "No anti-dilution" }
+      },
+      "invertForInvestor": true,
+      "clauseRefs": ["clause_13_1", "clause_13_2", "clause_13_3"],
+      "required": true
+    },
+    {
+      "id": 35,
+      "text": "Is there to be an ESOP for key employees?",
+      "responseType": "dropdown",
+      "options": ["Yes", "No"],
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_1_1i", "clause_5_2c", "clause_5_5", "clause_7", "clause_9_5e", "clause_13_3a", "schedule_6_1e"],
+      "required": true
+    },
+    {
+      "id": 36,
+      "text": "What percentage is set aside for the ESOP?",
+      "responseType": "emoji",
+      "emojiOptions": {
+        "aggressive": "🔥",
+        "balanced": "⚖️",
+        "friendly": "🪶"
+      },
+      "emojiLabels": {
+        "founderDraft": { "aggressive": "15%", "balanced": "10%", "friendly": "7.5%" },
+        "investorDraft": { "aggressive": "7.5%", "balanced": "10%", "friendly": "15%" }
+      },
+      "invertForInvestor": true,
+      "clauseRefs": ["clause_7"],
+      "conditionalOn": { "promptId": 35, "equals": "Yes" },
+      "required": false
+    },
+    {
+      "id": 37,
+      "text": "How many board directors will there be at signing?",
+      "responseType": "dropdown",
+      "options": ["2", "3", "4", "5", "Other"],
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_4_1"],
+      "required": true
+    },
+    {
+      "id": 38,
+      "text": "How many of the directors can be appointed by the Founders?",
+      "responseType": "dropdown",
+      "options": ["1", "2", "3"],
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_4_1a"],
+      "required": true
+    },
+    {
+      "id": 39,
+      "text": "What are the names of the initial Founder Directors",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_6_clause_2"],
+      "required": true
+    },
+    {
+      "id": 40,
+      "text": "How many of the directors can be appointed by the Investors?",
+      "responseType": "dropdown",
+      "options": ["1", "2"],
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_4_1b"],
+      "required": true
+    },
+    {
+      "id": 41,
+      "text": "What are the names of the initial Investor Director(s)",
+      "responseType": "text",
+      "invertForInvestor": false,
+      "clauseRefs": ["schedule_6_clause_3"],
+      "required": true
+    },
+    {
+      "id": 42,
+      "text": "Will there be an Independent Director?",
+      "responseType": "dropdown",
+      "options": ["No", "Yes"],
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_4_1c"],
+      "required": true
+    },
+    {
+      "id": 43,
+      "text": "How often are board meetings to be held (including by phone)?",
+      "responseType": "emoji",
+      "emojiOptions": {
+        "aggressive": "🔥",
+        "balanced": "⚖️",
+        "friendly": "🪶"
+      },
+      "emojiLabels": {
+        "founderDraft": { "aggressive": "Twice per annum", "balanced": "Three per annum", "friendly": "Four per annum" },
+        "investorDraft": { "aggressive": "Twice per annum", "balanced": "Three per annum", "friendly": "Four per annum" }
+      },
+      "invertForInvestor": false,
+      "clauseRefs": ["clause_4_2a"],
+      "required": true
+    },
+    {
+      "id": 44,
+      "text": "Will the Investor Director(s) have approval rights over annual revisions to Business Plan and budget",
+      "responseType": "emoji",
+      "emojiOptions": {
+        "aggressive": "🔥",
+        "balanced": "⚖️",
+        "friendly": "🪶"
+      },
+      "emojiLabels": {
+        "founderDraft": { "aggressive": "No", "balanced": "No", "friendly": "Yes" },
+        "investorDraft": { "aggressive": "Yes", "balanced": "Yes", "friendly": "No" }
+      },
+      "invertForInvestor": true,
+      "clauseRefs": ["clause_4_2a"],
+      "required": true
+    },
+    {
+      "id": 45,
+      "text": "Information rights for Investors on the Board",
+      "responseType": "emoji",
+      "emojiOptions": {
+        "aggressive": "🔥",
+        "balanced": "⚖️",
+        "friendly": "🪶"
+      },
+      "emojiLabels": {
+        "founderDraft": { "aggressive": "No specific rights", "balanced": "Standard (a, b, c)", "friendly": "Extended (with 120 day language)" },
+        "investorDraft": { "aggressive": "Extended (with 120 day language)", "balanced": "Standard (a, b, c)", "friendly": "No specific rights" }
+      },
+      "invertForInvestor": true,
+      "clauseRefs": ["clause_4_2a", "clause_4_3"],
+      "required": true
+    },
+    {
+      "id": 46,
+      "text": "Reserved Matters requiring Investor consent",
+      "responseType": "emoji",
+      "emojiOptions": {
+        "aggressive": "🔥",
+        "balanced": "⚖️",
+        "friendly": "🪶"
+      },
+      "emojiLabels": {
+        "founderDraft": { "aggressive": "No reserved matters", "balanced": "Standard reserved matters", "friendly": "Extensive reserved matters" },
+        "investorDraft": { "aggressive": "Extensive reserved matters", "balanced": "Standard reserved matters", "friendly": "No reserved matters" }
+      },
+      "invertForInvestor": true,
+      "clauseRefs": ["clause_5"],
+      "required": true
+    },
+    {
+      "id": 47,
+      "text": "Venture capital amendments clause",
+      "responseType": "emoji",
+      "emojiOptions": {
+        "aggressive": "🔥",
+        "balanced": "⚖️",
+        "friendly": "🪶"
+      },
+      "emojiLabels": {
+        "founderDraft": { "aggressive": "Yes", "balanced": "Yes", "friendly": "No" },
+        "investorDraft": { "aggressive": "No", "balanced": "Yes", "friendly": "Yes" }
+      },
+      "invertForInvestor": true,
+      "clauseRefs": ["clause_18_1"],
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "section": "front_matter",
+  "title": {
+    "text": "SHAREHOLDERS' AGREEMENT"
+  },
+  "preamble": {
+    "text": "This Shareholders' Agreement (the \"Agreement\") is made on the date of execution between:"
+  },
+  "parties": [
+    {
+      "id": "party_company",
+      "number": "(1)",
+      "template": "{company_name} (the \"Company\"), an English private limited company with registered number {company_number} and address at {company_address};"
+    },
+    {
+      "id": "party_founders",
+      "number": "(2)",
+      "template": "The Founders, whose names and details appear in Schedule 1 (the \"Founders\"); and"
+    },
+    {
+      "id": "party_investors",
+      "number": "(3)",
+      "template": "The Investors, whose names and details appear in Schedule 2 (the \"Investors\")"
+    }
+  ],
+  "partiesClosing": {
+    "text": "Each is a \"Party\" and together the \"Parties\"."
+  }
+}

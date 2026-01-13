@@ -1,0 +1,158 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "explanations": [
+    {
+      "promptId": 1,
+      "title": "Document Type Selection",
+      "summary": "Select the type of legal document you want to create.",
+      "details": "This will fetch the shareholder agreement template. A Shareholder Agreement (SHA) is a contract between shareholders that governs the relationship between them and sets out their rights and obligations in relation to the company and each other."
+    },
+    {
+      "promptId": 2,
+      "title": "Party Perspective",
+      "summary": "This will affect how I draft the contract, so that it is drafted from your favoured perspective.",
+      "details": "In each clause that has emoji prompts, this response will determine whether the fire and feather emojis are in the order drafted in the template (ie pro-Founder) or reversed (pro-Investor). Selecting Company or Founders will draft the agreement with terms more favourable to founders. Selecting Lead Investor will reverse the aggressive/friendly interpretations to favour investors."
+    },
+    {
+      "promptId": 3,
+      "title": "Drafting Stance",
+      "summary": "This is your call but a balanced approach will most likely be more acceptable to the Investors.",
+      "details": "The three approaches determine how the variable clauses are drafted: Aggressive (🔥) provides the most favourable terms for your party. Balanced (⚖️) represents market-standard middle ground that is typically acceptable to both parties. Friendly (🪶) is most accommodating to the counterparty and may help negotiations proceed smoothly.",
+      "marketNorm": "Balanced approach is most common and generally leads to faster negotiations.",
+      "warnings": {
+        "aggressive": "Taking an aggressive stance on all clauses may delay negotiations and could deter the counterparty.",
+        "friendly": "A friendly stance concedes more to the counterparty which may not be in your best interests."
+      }
+    },
+    {
+      "promptId": 4,
+      "title": "Company Name",
+      "summary": "Accurately put the full legal name of the company.",
+      "details": "Enter the complete registered name of the company as it appears on Companies House. This name will be used throughout the agreement including in the parties clause, definitions, and signature blocks."
+    },
+    {
+      "promptId": 5,
+      "title": "Jurisdiction of Incorporation",
+      "summary": "This will drive the decision on the governing law and the currency of the funds being invested.",
+      "details": "For companies incorporated in England, English law will typically govern the agreement and investment amounts will be in GBP. The jurisdiction of incorporation affects various legal requirements and protections available under the agreement."
+    },
+    {
+      "promptId": 6,
+      "title": "Governing Law",
+      "summary": "For an English company, English law is recommended.",
+      "details": "The governing law clause determines which country's laws will be used to interpret the agreement. For an English company, using English law ensures consistency with the company's corporate governance requirements and provides access to the English courts for dispute resolution."
+    },
+    {
+      "promptId": 7,
+      "title": "Company Registration Number",
+      "summary": "Contracts always look more complete and professional with this information included. Include it now so you don't have to amend it later.",
+      "details": "The company registration number is a unique identifier assigned by Companies House when the company was incorporated. You can find this number on the company's certificate of incorporation or by searching Companies House records."
+    },
+    {
+      "promptId": 8,
+      "title": "Registered Address",
+      "summary": "Contracts always look more complete and professional with this information included.",
+      "details": "Enter the company's registered office address as recorded at Companies House. This is the official address for legal correspondence and must be kept up to date with Companies House."
+    },
+    {
+      "promptId": 9,
+      "title": "Funding Round",
+      "summary": "Select the investment stage that best describes this funding round.",
+      "details": "Pre-Seed: The earliest funding stage, usually involving founders, friends, family, or angel investors. Used to validate the business idea, conduct market research, and develop a minimum viable product (MVP).\n\nSeed: Helps develop the product, test market fit, and build the initial team. Typically funded by angel investors, early-stage venture capital firms, or via crowdfunding platforms.\n\nSeries A: Focuses on optimizing the product or service, expanding the user base, and establishing a scalable business model. Venture capital firms typically lead this round, investing larger amounts once the business shows real traction.\n\nSeries B: Supports scaling operations, entering new markets, and increasing market share. Investors are typically growth-stage venture capital firms and private equity firms, as the company has proven market fit and revenue potential.",
+      "marketNorm": "Different rounds typically have different investor expectations and deal terms."
+    },
+    {
+      "promptId": 10,
+      "title": "Total Investment Amount",
+      "summary": "This is the amount of capital coming from the new Investors on the date of this Agreement.",
+      "details": "Enter the total amount being invested by all investors at the closing of this round. This amount will be used to validate that individual investor contributions sum to the correct total. The currency is automatically set to GBP for English companies."
+    },
+    {
+      "promptId": 11,
+      "title": "Additional Investment Capacity",
+      "summary": "This will ensure that the agreement remains open for additional investors.",
+      "details": "If you intend to leave the round open for additional investors after the initial closing, enter the maximum additional amount that may be raised. This allows new investors to join on the same terms without requiring a new agreement. Leave blank or enter zero if the round will close completely at signing."
+    },
+    {
+      "promptId": 12,
+      "title": "Number of Founders",
+      "summary": "Here cover founders that will have shares at the date of the agreement. This should include new shares being granted now in addition to existing shares held.",
+      "details": "Select the number of founders who will be signing the agreement. This determines how many founder entries will appear in Schedule 1 and how many signature blocks will be included. Only include individuals who will hold shares in the company at the date of the agreement."
+    },
+    {
+      "promptId": 13,
+      "title": "Founder 1 Name",
+      "summary": "Insert the first founder's name.",
+      "details": "Enter the full legal name of the first founder as it will appear on the agreement. This should match the name on official identification documents."
+    },
+    {
+      "promptId": 14,
+      "title": "Founder 1 Address",
+      "summary": "Insert the founder's address.",
+      "details": "Enter the residential address of the first founder. This address will be used for official correspondence and notices under the agreement."
+    },
+    {
+      "promptId": 15,
+      "title": "Founder 2 Name",
+      "summary": "Insert the second founder's name.",
+      "details": "Enter the full legal name of the second founder as it will appear on the agreement. This should match the name on official identification documents."
+    },
+    {
+      "promptId": 16,
+      "title": "Founder 2 Address",
+      "summary": "Insert the founder's address.",
+      "details": "Enter the residential address of the second founder. This address will be used for official correspondence and notices under the agreement."
+    },
+    {
+      "promptId": 17,
+      "title": "Number of Investors",
+      "summary": "Insert the number of new Investors as of the date of the agreement.",
+      "details": "Select the number of external investors (excluding founders) who will be signing the agreement. This determines how many investor entries will appear in Schedule 2 and how many investor signature blocks will be included."
+    },
+    {
+      "promptId": 18,
+      "title": "Investor 1 Name",
+      "summary": "Insert the first Investor's name.",
+      "details": "Enter the full legal name of the first investor. For individual investors, use their legal name. For corporate investors, use the full registered company name."
+    },
+    {
+      "promptId": 19,
+      "title": "Investor 1 Address",
+      "summary": "Insert the first Investor's address.",
+      "details": "Enter the address of the first investor. For individuals, use their residential or business address. For corporate investors, use the registered office address."
+    },
+    {
+      "promptId": 20,
+      "title": "Investor 2 Name",
+      "summary": "Insert the second Investor's name.",
+      "details": "Enter the full legal name of the second investor. For individual investors, use their legal name. For corporate investors, use the full registered company name."
+    },
+    {
+      "promptId": 21,
+      "title": "Investor 2 Address",
+      "summary": "Insert the second Investor's address.",
+      "details": "Enter the address of the second investor. For individuals, use their residential or business address. For corporate investors, use the registered office address."
+    },
+    {
+      "promptId": 22,
+      "title": "Founder Share Type",
+      "summary": "Select the type of shares founders are receiving.",
+      "details": "Ordinary Shares is the norm because they capture the ultimate value of the Company. SAFE Notes are common for third party investors rather than founders. Preferred Shares are used by institutional investors in Series A rounds and later rounds by VCs to get certain additional rights on top of the rights of Ordinary Shares.",
+      "marketNorm": "Founders typically hold Ordinary Shares as these represent basic ownership in the company."
+    },
+    {
+      "promptId": 23,
+      "title": "Founder 1 Share Count",
+      "summary": "Enter the total number of ordinary shares for founder 1.",
+      "details": "This will be the total number of ordinary shares held by that founder at signing of the Shareholder Agreement. Include both existing shares and any new shares being issued as part of this transaction."
+    },
+    {
+      "promptId": 24,
+      "title": "Founder 1 Vesting Period",
+      "summary": "Select the vesting schedule for founder 1's shares.",
+      "details": "Founder shares that have not been paid for in cash by the founder typically have a vesting period of 2, 3 or 4 years usually with a certain percentage to vest at the end of each year. If the founder leaves before the end of the vesting period he/she only owns the shares that have vested.",
+      "marketNorm": "A 4-year vesting schedule is standard for founder shares in UK startups."
+    }
+  ]
+}

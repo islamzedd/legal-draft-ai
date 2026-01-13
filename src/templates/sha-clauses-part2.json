@@ -1,0 +1,297 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "section": "clauses_6_to_9",
+  "clauses": [
+    {
+      "id": "clause_6",
+      "number": "6",
+      "title": "FOUNDER VESTING AND LEAVERS",
+      "subClauses": [
+        {
+          "id": "clause_6_1",
+          "number": "6.1",
+          "title": "Vesting of Founder Shares",
+          "content": "Other than any Founder Shares subscribed for in cash, Founder Shares shall vest over the period set out in Schedule 1 for the respective Founders, unless otherwise approved by the Founder Directors and one Investor Director."
+        },
+        {
+          "id": "clause_6_2",
+          "number": "6.2",
+          "title": "Leaver Provisions",
+          "content": "A Founder is a:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "Good Leaver if leaving due to death, disability, redundancy, or any other reason approved by the Board including one Investor Director;"
+            },
+            {
+              "marker": "(b)",
+              "content": "Bad Leaver if leaving voluntarily or dismissed for cause."
+            }
+          ]
+        },
+        {
+          "id": "clause_6_3",
+          "number": "6.3",
+          "title": "Buy-Back on Departure",
+          "subClauses": [
+            {
+              "id": "clause_6_3_1",
+              "number": "6.3.1",
+              "content": "On a Founder ceasing to be involved with the Company (the \"Leaver Date\"), the Company (acting by the Board excluding the relevant Founder if a Founder Director) shall have the right, but not the obligation, to require that such Founder (the \"Leaver\") sells all or any of their Shares in accordance with this Clause 6.3."
+            },
+            {
+              "id": "clause_6_3_2",
+              "number": "6.3.2",
+              "content": "The right in Clause 6.3.1 shall be exercisable by written notice (a \"Leaver Notice\") served on the Leaver within 60 days of the Leaver Date. If no Leaver Notice is served within that period, the right to require a sale of vested Shares under this Clause 6.3 shall lapse in respect of that departure (but any transfer restrictions under Clause {ref:clause_8} shall continue to apply)."
+            },
+            {
+              "id": "clause_6_3_3",
+              "number": "6.3.3",
+              "content": "Upon service of a Leaver Notice:",
+              "items": [
+                {
+                  "marker": "(a)",
+                  "content": "all unvested Founder Shares held by the Leaver shall be sold to the Company (or its nominee) at nominal value (if a Good Leaver) or at a value agreed by the Board (if a Bad Leaver); and"
+                },
+                {
+                  "marker": "(b)",
+                  "content": "any vested Founder Shares specified in the Leaver Notice shall be sold at fair market value determined by the Board acting reasonably / an independent valuer at the cost of the Company."
+                }
+              ]
+            },
+            {
+              "id": "clause_6_3_4",
+              "number": "6.3.4",
+              "content": "Completion of the transfer of shares from a Leaver (\"Leaver Shares\") shall take place within 20 Business Days of the date of the Leaver Notice (or such other date as the parties may agree), at which time:",
+              "items": [
+                {
+                  "marker": "(a)",
+                  "content": "the Leaver shall deliver duly executed stock transfer forms and share certificates (or undertakings as to any lost certificates); and"
+                },
+                {
+                  "marker": "(b)",
+                  "content": "the Company (or other purchaser(s), if applicable) shall pay the aggregate consideration due for the Leaver Shares."
+                }
+              ]
+            },
+            {
+              "id": "clause_6_3_5",
+              "number": "6.3.5",
+              "content": "If the Leaver fails to comply with its obligations in Clause 6.3.4, the Leaver irrevocably appoints the Company as its attorney to execute any documents and do anything necessary to give effect to the transfer of the Leaver Shares on its behalf and to hold the purchase money on trust for the Leaver."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clause_7",
+      "number": "7",
+      "title": "ESOP",
+      "isConditional": true,
+      "conditionalOn": "has_esop",
+      "isVariable": true,
+      "variantKey": "esop_percentage",
+      "content": "The Company shall implement and maintain an ESOP representing {variant_esop_percentage}% of the fully diluted share capital. Grants under the ESOP require Board approval."
+    },
+    {
+      "id": "clause_8",
+      "number": "8",
+      "title": "TRANSFER OF SHARES",
+      "subClauses": [
+        {
+          "id": "clause_8_1",
+          "number": "8.1",
+          "title": "General Restrictions",
+          "content": "No Shareholder may transfer any Shares except:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "pursuant to this Clause 8; or"
+            },
+            {
+              "marker": "(b)",
+              "content": "pursuant to Clause {ref:clause_10} (Tag-Along);"
+            },
+            {
+              "marker": "(c)",
+              "content": "pursuant to Clause {ref:clause_11} (Drag-Along); or"
+            },
+            {
+              "marker": "(d)",
+              "content": "with the prior written consent of the Board."
+            }
+          ],
+          "closingText": "Any purported transfer in breach of this Clause 8 shall be void, and the Company shall not register such transfer."
+        },
+        {
+          "id": "clause_8_2",
+          "number": "8.2",
+          "title": "Transfer Notice Procedure",
+          "content": "A Shareholder wishing to transfer Shares (the \"Seller\") must serve on the Board a written notice (\"Transfer Notice\"), specifying:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "the number of Shares to be sold (\"Sale Shares\");"
+            },
+            {
+              "marker": "(b)",
+              "content": "the proposed price per Share;"
+            },
+            {
+              "marker": "(c)",
+              "content": "the identity of the proposed buyer (if any) provided that the proposed buyer may not be a competitor of the Company as determined by the Board, unless permitted by the Board; and"
+            },
+            {
+              "marker": "(d)",
+              "content": "any other commercial terms of the proposed transaction."
+            }
+          ],
+          "closingText": "Notwithstanding that a third-party buyer may have been identified, a Transfer Notice constitutes an irrevocable offer to sell the Sale Shares to the existing Shareholders under the pre-emption rights in this Clause 8."
+        },
+        {
+          "id": "clause_8_3",
+          "number": "8.3",
+          "title": "Offer to Existing Shareholders",
+          "content": "Within 10 Business Days of receiving a Transfer Notice, the Company shall circulate it to all Shareholders (other than the Seller). Each such Shareholder may, within 10 Business Days of circulation, elect to purchase all or any portion of the Sale Shares pro rata to their existing holdings.",
+          "closingText": "If oversubscribed, allocations shall be scaled back proportionately. If undersubscribed, the Company shall offer the remaining shares to those electing Shareholders on an oversubscription basis."
+        },
+        {
+          "id": "clause_8_4",
+          "number": "8.4",
+          "title": "Sale to External Buyer",
+          "content": "If, after completing the procedures in Clause 8.3, any Sale Shares remain unsold, the Seller may, within 30 Business Days of expiry of the notice periods, sell those remaining Sale Shares to the pre-identified external buyer in the Transfer Notice on terms no more favourable than those offered to existing Shareholders.",
+          "closingText": "If the sale does not complete within that period, the Seller must recommence the process with a new Transfer Notice."
+        },
+        {
+          "id": "clause_8_5",
+          "number": "8.5",
+          "title": "Completion Mechanics",
+          "content": "Completion of any transfer under this Clause shall occur within 10 Business Days after acceptance, whereupon:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "the Seller shall deliver duly executed stock transfer forms and share certificates (or lost certificate undertakings); and"
+            },
+            {
+              "marker": "(b)",
+              "content": "the purchaser(s) shall pay the purchase price in immediately available funds; and"
+            },
+            {
+              "marker": "(c)",
+              "content": "the purchaser if not already party to this Agreement executes and delivers a Deed of Adherence and failure to do so shall mean that the Board can chose not to register the transfer."
+            }
+          ]
+        },
+        {
+          "id": "clause_8_6",
+          "number": "8.6",
+          "title": "Permitted Transfers",
+          "content": "The following transfers are \"Permitted Transfers\" not requiring Board consent, provided that written notice is given to the Company:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "to an Affiliate;"
+            },
+            {
+              "marker": "(b)",
+              "content": "to a family member or family trust (individuals only); or"
+            },
+            {
+              "marker": "(c)",
+              "content": "on death, to the personal representatives of the deceased Shareholder."
+            }
+          ],
+          "closingText": "All Permitted Transferees must sign a Deed of Adherence."
+        },
+        {
+          "id": "clause_8_7",
+          "number": "8.7",
+          "title": "Power of Attorney",
+          "content": "If a Shareholder fails to execute required transfer documents, they irrevocably appoint the Company as attorney to execute all documents and do anything necessary to effect the transfer."
+        }
+      ]
+    },
+    {
+      "id": "clause_9",
+      "number": "9",
+      "title": "PRE-EMPTION ON NEW ISSUES OF SHARES",
+      "subClauses": [
+        {
+          "id": "clause_9_1",
+          "number": "9.1",
+          "title": "Offer Notice",
+          "content": "Before issuing any new Shares (other than exempt share issues under Clause 9.5), the Company shall give all Shareholders a written notice (\"Offer Notice\") specifying:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "the number of Shares offered;"
+            },
+            {
+              "marker": "(b)",
+              "content": "the proposed issue price;"
+            },
+            {
+              "marker": "(c)",
+              "content": "the period for acceptance (minimum 15 Business Days); and"
+            },
+            {
+              "marker": "(d)",
+              "content": "the date for completion."
+            }
+          ]
+        },
+        {
+          "id": "clause_9_2",
+          "number": "9.2",
+          "title": "Basic Right of Pre-Emption",
+          "content": "Each Shareholder may apply for all or any part of its pro rata entitlement. Applications shall be made within the acceptance period specified in the Offer Notice."
+        },
+        {
+          "id": "clause_9_3",
+          "number": "9.3",
+          "title": "Oversubscription",
+          "content": "Shareholders may apply for additional Shares. Oversubscription allocations shall be made pro rata among oversubscribing Shareholders."
+        },
+        {
+          "id": "clause_9_4",
+          "number": "9.4",
+          "title": "Issue to Third Parties",
+          "content": "Any Shares not taken up by Shareholders may be issued to third parties within 20 Business Days after the acceptance period, on terms no more favourable than those offered to Shareholders."
+        },
+        {
+          "id": "clause_9_5",
+          "number": "9.5",
+          "title": "Exempt Shares",
+          "content": "The pre-emption rights in this Clause do not apply to:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "Shares issued to a strategic investor as identified by the Board as bringing strategic value to the Company in addition to financial capital;"
+            },
+            {
+              "marker": "(b)",
+              "content": "Shares issued as consideration for an acquisition approved under Clause {ref:clause_5};"
+            },
+            {
+              "marker": "(c)",
+              "content": "Shares issued in connection with debt facilities approved under Clause {ref:clause_5}."
+            },
+            {
+              "marker": "(d)",
+              "content": "Shares issued on conversion of Preferred Shares; or",
+              "isConditional": true,
+              "conditionalOn": "has_preferred_shares"
+            },
+            {
+              "marker": "(e)",
+              "content": "Shares issued under the ESOP;",
+              "isConditional": true,
+              "conditionalOn": "has_esop"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

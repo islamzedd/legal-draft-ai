@@ -1,0 +1,133 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "section": "definitions",
+  "clause": {
+    "id": "clause_1",
+    "number": "1",
+    "title": "DEFINITIONS AND INTERPRETATION",
+    "subClauses": [
+      {
+        "id": "clause_1_1",
+        "number": "1.1",
+        "title": "Definitions",
+        "preamble": "In this Agreement, unless the context otherwise requires:",
+        "definitions": [
+          {
+            "term": "Act",
+            "definition": "means the Companies Act 2006."
+          },
+          {
+            "term": "Articles",
+            "definition": "means the articles of association adopted by the Company."
+          },
+          {
+            "term": "Board",
+            "definition": "means the duly appointed board of directors of the Company."
+          },
+          {
+            "term": "Business Day",
+            "definition": "means a day (other than a Saturday, Sunday or public holiday) when banks are generally open in London."
+          },
+          {
+            "term": "Business Plan",
+            "definition": "means the business plan of the Company as of the date of this Agreement and as updated from time to time with the approval of the Board."
+          },
+          {
+            "term": "Completion",
+            "definition": "means completion of the subscription of Shares under this Agreement."
+          },
+          {
+            "term": "Confidential Information",
+            "definition": "means all information (in any form) relating to the Company or its business that is not publicly available."
+          },
+          {
+            "term": "Deed of Adherence",
+            "definition": "means the deed of adherence in Schedule 5 or any similar form of deed of adherence pursuant to which a person is intended to become a Shareholder under this Agreement."
+          },
+          {
+            "term": "ESOP",
+            "definition": "means the employee share option plan established by the Company and referred to in Clause {ref:clause_7}.",
+            "isConditional": true,
+            "conditionalOn": "has_esop"
+          },
+          {
+            "term": "Investors",
+            "definition": "includes any person that becomes a party to this Agreement as an Investor pursuant to a Deed of Adherence."
+          },
+          {
+            "term": "Investor Majority",
+            "definition": "means Investors holding more than 50% of the Shares held by all of the Investors."
+          },
+          {
+            "term": "Liquidation Event",
+            "definition": "means:",
+            "items": [
+              "a sale of all or substantially all assets of the Company;",
+              "a sale of Shares or other securities resulting in any person (or persons acting in concert) acquiring more than 50% of the voting power of the Company;",
+              "a merger, consolidation or reorganisation where shareholders lose majority voting control;",
+              "any winding-up, dissolution or liquidation of the Company."
+            ]
+          },
+          {
+            "term": "Ordinary Shares",
+            "definition": "means the ordinary shares in the capital of the Company."
+          },
+          {
+            "term": "Permitted Capital Raising",
+            "definition": "means capital being raised through the Company's {round_type} round, any additional raising of capital by the Company up to £{additional_capital} or any additional capital as determined by the Board as necessary to achieve the Business Plan including the consent of an Investor Director."
+          },
+          {
+            "term": "Preferred Shares",
+            "definition": "means the shares with the rights set out in this Agreement and the Articles.",
+            "isConditional": true,
+            "conditionalOn": "has_preferred_shares"
+          },
+          {
+            "term": "Realisation Event",
+            "definition": "means an initial public offering of shares in the Company or a Liquidation Event."
+          },
+          {
+            "term": "Shareholder",
+            "definition": "means any holder of Shares in the Company."
+          },
+          {
+            "term": "Shares",
+            "definition": "means shares in the capital of the Company (of any class)."
+          }
+        ]
+      },
+      {
+        "id": "clause_1_2",
+        "number": "1.2",
+        "title": "Interpretation",
+        "items": [
+          {
+            "marker": "",
+            "content": "References to legislation include amendments and re-enactments."
+          },
+          {
+            "marker": "",
+            "content": "References to a person includes bodies corporate and other legal entities."
+          },
+          {
+            "marker": "",
+            "content": "Words in the singular include the plural (and vice versa)."
+          },
+          {
+            "marker": "",
+            "content": "References to Clauses and Schedules are to those of this Agreement."
+          },
+          {
+            "marker": "",
+            "content": "Defined terms used in the Act or the Articles shall apply in this Agreement unless separately defined herein."
+          },
+          {
+            "marker": "",
+            "content": "If there is any conflict between this Agreement and the Articles, this Agreement prevails and the Shareholders shall procure amendments to the Articles."
+          }
+        ]
+      }
+    ]
+  }
+}

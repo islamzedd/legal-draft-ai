@@ -1,0 +1,245 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "clauseVariants": [
+    {
+      "clauseId": "liquidation_preference",
+      "name": "Liquidation Preference",
+      "promptId": 33,
+      "clauseRefs": ["clause_12_1", "clause_12_2", "clause_12_3", "clause_12_4"],
+      "invertForInvestor": true,
+      "variants": {
+        "aggressive": {
+          "label": "No preference",
+          "multiplier": 0,
+          "clause_12_1": "On a Liquidation Event, the holders of Preferred Shares shall rank pari passu with the holders of Ordinary Shares and shall participate in any distribution of assets on a pro rata basis according to the number of shares held.",
+          "clause_12_2": "For the avoidance of doubt, there shall be no liquidation preference attaching to the Preferred Shares.",
+          "clause_12_3": "",
+          "clause_12_4": ""
+        },
+        "balanced": {
+          "label": "1x",
+          "multiplier": 1,
+          "clause_12_1": "On a Liquidation Event, the holders of Preferred Shares shall be entitled to receive, in priority to any distribution to the holders of Ordinary Shares, an amount equal to one times (1x) the Subscription Price paid for such Preferred Shares (the \"Liquidation Preference Amount\").",
+          "clause_12_2": "After payment of the Liquidation Preference Amount, any remaining assets available for distribution shall be distributed to all shareholders (including the holders of Preferred Shares) pro rata according to the number of shares held on an as-converted basis.",
+          "clause_12_3": "The Liquidation Preference shall be non-participating, meaning that holders of Preferred Shares who receive their Liquidation Preference Amount shall not participate in further distributions unless they convert their Preferred Shares to Ordinary Shares.",
+          "clause_12_4": "The Preferred Shares shall rank senior to the Ordinary Shares and any other class of shares in respect of the Liquidation Preference."
+        },
+        "friendly": {
+          "label": "1.5x",
+          "multiplier": 1.5,
+          "clause_12_1": "On a Liquidation Event, the holders of Preferred Shares shall be entitled to receive, in priority to any distribution to the holders of Ordinary Shares, an amount equal to one and a half times (1.5x) the Subscription Price paid for such Preferred Shares (the \"Liquidation Preference Amount\").",
+          "clause_12_2": "After payment of the Liquidation Preference Amount, any remaining assets available for distribution shall be distributed to all shareholders (including the holders of Preferred Shares) pro rata according to the number of shares held on an as-converted basis.",
+          "clause_12_3": "The Liquidation Preference shall be non-participating, meaning that holders of Preferred Shares who receive their Liquidation Preference Amount shall not participate in further distributions unless they convert their Preferred Shares to Ordinary Shares.",
+          "clause_12_4": "The Preferred Shares shall rank senior to the Ordinary Shares and any other class of shares in respect of the Liquidation Preference."
+        }
+      },
+      "investorVariants": {
+        "aggressive": {
+          "label": "2x",
+          "multiplier": 2,
+          "clause_12_1": "On a Liquidation Event, the holders of Preferred Shares shall be entitled to receive, in priority to any distribution to the holders of Ordinary Shares, an amount equal to two times (2x) the Subscription Price paid for such Preferred Shares (the \"Liquidation Preference Amount\").",
+          "clause_12_2": "After payment of the Liquidation Preference Amount, any remaining assets available for distribution shall be distributed to all shareholders (including the holders of Preferred Shares) pro rata according to the number of shares held on an as-converted basis.",
+          "clause_12_3": "The Liquidation Preference shall be non-participating, meaning that holders of Preferred Shares who receive their Liquidation Preference Amount shall not participate in further distributions unless they convert their Preferred Shares to Ordinary Shares.",
+          "clause_12_4": "The Preferred Shares shall rank senior to the Ordinary Shares and any other class of shares in respect of the Liquidation Preference."
+        },
+        "balanced": {
+          "label": "1.5x",
+          "multiplier": 1.5,
+          "clause_12_1": "On a Liquidation Event, the holders of Preferred Shares shall be entitled to receive, in priority to any distribution to the holders of Ordinary Shares, an amount equal to one and a half times (1.5x) the Subscription Price paid for such Preferred Shares (the \"Liquidation Preference Amount\").",
+          "clause_12_2": "After payment of the Liquidation Preference Amount, any remaining assets available for distribution shall be distributed to all shareholders (including the holders of Preferred Shares) pro rata according to the number of shares held on an as-converted basis.",
+          "clause_12_3": "The Liquidation Preference shall be non-participating, meaning that holders of Preferred Shares who receive their Liquidation Preference Amount shall not participate in further distributions unless they convert their Preferred Shares to Ordinary Shares.",
+          "clause_12_4": "The Preferred Shares shall rank senior to the Ordinary Shares and any other class of shares in respect of the Liquidation Preference."
+        },
+        "friendly": {
+          "label": "1x",
+          "multiplier": 1,
+          "clause_12_1": "On a Liquidation Event, the holders of Preferred Shares shall be entitled to receive, in priority to any distribution to the holders of Ordinary Shares, an amount equal to one times (1x) the Subscription Price paid for such Preferred Shares (the \"Liquidation Preference Amount\").",
+          "clause_12_2": "After payment of the Liquidation Preference Amount, any remaining assets available for distribution shall be distributed to all shareholders (including the holders of Preferred Shares) pro rata according to the number of shares held on an as-converted basis.",
+          "clause_12_3": "The Liquidation Preference shall be non-participating, meaning that holders of Preferred Shares who receive their Liquidation Preference Amount shall not participate in further distributions unless they convert their Preferred Shares to Ordinary Shares.",
+          "clause_12_4": "The Preferred Shares shall rank senior to the Ordinary Shares and any other class of shares in respect of the Liquidation Preference."
+        }
+      }
+    },
+    {
+      "clauseId": "anti_dilution",
+      "name": "Anti-Dilution Rights",
+      "promptId": 34,
+      "clauseRefs": ["clause_13_1", "clause_13_2", "clause_13_3"],
+      "invertForInvestor": true,
+      "variants": {
+        "aggressive": {
+          "label": "No anti-dilution",
+          "type": "none",
+          "clause_13_1": "The Preferred Shares shall not have any anti-dilution protection. In the event of a Down Round, the holders of Preferred Shares shall not be entitled to any adjustment to the conversion price or the issue of additional shares.",
+          "clause_13_2": "",
+          "clause_13_3": ""
+        },
+        "balanced": {
+          "label": "Weighted average (broad-based)",
+          "type": "weighted_average_broad",
+          "clause_13_1": "If the Company issues New Securities at a price per share less than the Conversion Price then in effect (a \"Down Round\"), the Conversion Price shall be adjusted in accordance with the broad-based weighted average formula set out in Schedule 4.",
+          "clause_13_2": "The adjusted Conversion Price shall be calculated using the following formula: CP2 = CP1 × (A + B) ÷ (A + C), where: CP2 = the new Conversion Price; CP1 = the Conversion Price in effect immediately prior to the new issue; A = the number of shares outstanding immediately prior to the new issue (on a fully-diluted basis); B = the total consideration received by the Company for the new issue divided by CP1; C = the number of shares issued in the new issue.",
+          "clause_13_3": "The following shall be excluded from the anti-dilution adjustment: (a) shares issued pursuant to the ESOP; (b) shares issued on conversion of the Preferred Shares; (c) shares issued as a dividend or distribution; (d) shares issued in connection with a bona fide acquisition approved by the Board; and (e) shares issued in a Qualified IPO."
+        },
+        "friendly": {
+          "label": "Full ratchet",
+          "type": "full_ratchet",
+          "clause_13_1": "If the Company issues New Securities at a price per share less than the Conversion Price then in effect (a \"Down Round\"), the Conversion Price shall be reduced to the price per share at which such New Securities were issued (the \"Full Ratchet Adjustment\").",
+          "clause_13_2": "For the avoidance of doubt, the Full Ratchet Adjustment shall apply regardless of the number of New Securities issued in the Down Round, ensuring that the holders of Preferred Shares are fully protected from dilution.",
+          "clause_13_3": "The following shall be excluded from the anti-dilution adjustment: (a) shares issued pursuant to the ESOP; (b) shares issued on conversion of the Preferred Shares; (c) shares issued as a dividend or distribution; and (d) shares issued in a Qualified IPO."
+        }
+      }
+    },
+    {
+      "clauseId": "esop_percentage",
+      "name": "ESOP Percentage",
+      "promptId": 36,
+      "clauseRefs": ["clause_7"],
+      "invertForInvestor": true,
+      "variants": {
+        "aggressive": {
+          "label": "15%",
+          "percentage": 15,
+          "clause_7": "The Company shall establish and maintain an employee share option plan (the \"ESOP\") with an option pool equal to fifteen percent (15%) of the fully-diluted share capital of the Company immediately following Completion. The ESOP shall be administered by the Board and options shall be granted in accordance with the terms approved by the Board from time to time."
+        },
+        "balanced": {
+          "label": "10%",
+          "percentage": 10,
+          "clause_7": "The Company shall establish and maintain an employee share option plan (the \"ESOP\") with an option pool equal to ten percent (10%) of the fully-diluted share capital of the Company immediately following Completion. The ESOP shall be administered by the Board and options shall be granted in accordance with the terms approved by the Board from time to time."
+        },
+        "friendly": {
+          "label": "7.5%",
+          "percentage": 7.5,
+          "clause_7": "The Company shall establish and maintain an employee share option plan (the \"ESOP\") with an option pool equal to seven and a half percent (7.5%) of the fully-diluted share capital of the Company immediately following Completion. The ESOP shall be administered by the Board and options shall be granted in accordance with the terms approved by the Board from time to time."
+        }
+      }
+    },
+    {
+      "clauseId": "board_meeting_frequency",
+      "name": "Board Meeting Frequency",
+      "promptId": 43,
+      "clauseRefs": ["clause_4_2a"],
+      "invertForInvestor": false,
+      "variants": {
+        "aggressive": {
+          "label": "Twice per annum",
+          "frequency": 2,
+          "clause_4_2a": "The Board shall meet at least twice per annum (either in person or by telephone or video conference) to review the Company's financial performance and strategic direction."
+        },
+        "balanced": {
+          "label": "Three per annum",
+          "frequency": 3,
+          "clause_4_2a": "The Board shall meet at least three times per annum (either in person or by telephone or video conference) to review the Company's financial performance and strategic direction."
+        },
+        "friendly": {
+          "label": "Four per annum",
+          "frequency": 4,
+          "clause_4_2a": "The Board shall meet at least four times per annum (either in person or by telephone or video conference) to review the Company's financial performance, strategic direction, and operational matters."
+        }
+      }
+    },
+    {
+      "clauseId": "investor_approval_rights",
+      "name": "Investor Approval Rights",
+      "promptId": 44,
+      "clauseRefs": ["clause_4_2a"],
+      "invertForInvestor": true,
+      "variants": {
+        "aggressive": {
+          "label": "No approval rights",
+          "hasApprovalRights": false,
+          "clause_4_2a_approval": "The Business Plan and annual budget shall be prepared by the Founders and presented to the Board for information purposes only."
+        },
+        "balanced": {
+          "label": "No approval rights",
+          "hasApprovalRights": false,
+          "clause_4_2a_approval": "The Business Plan and annual budget shall be prepared by the Founders and presented to the Board for information purposes only."
+        },
+        "friendly": {
+          "label": "Approval rights",
+          "hasApprovalRights": true,
+          "clause_4_2a_approval": "Any material revision to the Business Plan or annual budget shall require the prior written approval of the Investor Directors before being adopted by the Company."
+        }
+      }
+    },
+    {
+      "clauseId": "information_rights",
+      "name": "Information Rights",
+      "promptId": 45,
+      "clauseRefs": ["clause_4_3"],
+      "invertForInvestor": true,
+      "variants": {
+        "aggressive": {
+          "label": "No specific rights",
+          "level": "minimal",
+          "clause_4_3": "The Company shall provide such financial and operational information to the Investors as the Board may determine from time to time in its absolute discretion."
+        },
+        "balanced": {
+          "label": "Standard (a, b, c)",
+          "level": "standard",
+          "clause_4_3": "The Company shall provide the following information to each Investor: (a) audited annual financial statements within 90 days of the end of each financial year; (b) unaudited quarterly management accounts within 45 days of the end of each quarter; and (c) an annual budget and Business Plan within 30 days of the start of each financial year."
+        },
+        "friendly": {
+          "label": "Extended (with 120 day language)",
+          "level": "extended",
+          "clause_4_3": "The Company shall provide the following information to each Investor: (a) audited annual financial statements within 120 days of the end of each financial year (or such longer period as may be required to complete the audit); (b) unaudited quarterly management accounts within 45 days of the end of each quarter, including a comparison against budget and prior year; (c) an annual budget and Business Plan within 30 days of the start of each financial year; (d) monthly cash flow reports; and (e) such other information as any Investor may reasonably request from time to time."
+        }
+      }
+    },
+    {
+      "clauseId": "reserved_matters",
+      "name": "Reserved Matters",
+      "promptId": 46,
+      "clauseRefs": ["clause_5", "clause_5_1", "clause_5_2"],
+      "invertForInvestor": true,
+      "variants": {
+        "aggressive": {
+          "label": "No reserved matters",
+          "level": "none",
+          "clause_5": "There shall be no Reserved Matters requiring the consent of the Investors. All decisions relating to the management and operation of the Company shall be made by the Board or the shareholders in general meeting in accordance with the Articles.",
+          "clause_5_1": "",
+          "clause_5_2": ""
+        },
+        "balanced": {
+          "label": "Standard reserved matters",
+          "level": "standard",
+          "clause_5": "The Company shall not, without the prior written consent of the Investor Majority, take any of the following actions (the \"Reserved Matters\"):",
+          "clause_5_1": "Board Reserved Matters: (a) any change to the Business or nature of the Company's operations; (b) the adoption or amendment of any share option scheme; (c) any transaction with a Related Party; (d) the appointment or removal of the auditors; (e) any borrowing or incurring of indebtedness in excess of £50,000.",
+          "clause_5_2": "Shareholder Reserved Matters: (a) any amendment to the Articles; (b) any increase or reduction of share capital; (c) any issue of new shares (other than pursuant to the ESOP); (d) any sale, merger, or winding up of the Company; (e) the declaration or payment of any dividend."
+        },
+        "friendly": {
+          "label": "Extensive reserved matters",
+          "level": "extensive",
+          "clause_5": "The Company shall not, without the prior written consent of the Investor Majority, take any of the following actions (the \"Reserved Matters\"):",
+          "clause_5_1": "Board Reserved Matters: (a) any change to the Business or nature of the Company's operations; (b) the adoption or amendment of any share option scheme; (c) any transaction with a Related Party exceeding £10,000; (d) the appointment or removal of the auditors; (e) any borrowing or incurring of indebtedness in excess of £25,000; (f) entry into any material contract; (g) any capital expenditure in excess of £25,000; (h) the hiring or termination of any employee with a salary exceeding £75,000; (i) any change to the Company's accounting policies; (j) the establishment of any subsidiary or acquisition of any interest in another company.",
+          "clause_5_2": "Shareholder Reserved Matters: (a) any amendment to the Articles; (b) any increase or reduction of share capital; (c) any issue of new shares (other than pursuant to the ESOP); (d) any sale, merger, consolidation, or winding up of the Company; (e) the declaration or payment of any dividend or other distribution; (f) any change to the rights attaching to any class of shares; (g) any grant of security over the Company's assets; (h) any related party transaction; (i) any change to the Company's financial year end."
+        }
+      }
+    },
+    {
+      "clauseId": "vc_amendments",
+      "name": "VC Amendments Clause",
+      "promptId": 47,
+      "clauseRefs": ["clause_18_1"],
+      "invertForInvestor": true,
+      "variants": {
+        "aggressive": {
+          "label": "Yes - included",
+          "included": true,
+          "clause_18_1": "Notwithstanding any other provision of this Agreement, this Agreement may be amended or varied by the written agreement of the Company, the Founder Majority, and the Investor Majority, and any such amendment shall be binding on all parties to this Agreement. This clause is intended to provide flexibility to adapt the terms of this Agreement as the Company evolves and raises further capital."
+        },
+        "balanced": {
+          "label": "Yes - included",
+          "included": true,
+          "clause_18_1": "Notwithstanding any other provision of this Agreement, this Agreement may be amended or varied by the written agreement of the Company, the Founder Majority, and the Investor Majority, and any such amendment shall be binding on all parties to this Agreement. This clause is intended to provide flexibility to adapt the terms of this Agreement as the Company evolves and raises further capital."
+        },
+        "friendly": {
+          "label": "No - excluded",
+          "included": false,
+          "clause_18_1": "This Agreement may only be amended or varied by the unanimous written consent of all parties hereto."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "mappings": [
+    {
+      "promptId": 1,
+      "targets": [
+        { "location": "template_selection", "type": "conditional", "field": "documentType" }
+      ]
+    },
+    {
+      "promptId": 2,
+      "targets": [
+        { "location": "global", "type": "perspective", "field": "partyPerspective" }
+      ]
+    },
+    {
+      "promptId": 3,
+      "targets": [
+        { "location": "global", "type": "stance", "field": "globalStance" }
+      ]
+    },
+    {
+      "promptId": 4,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "company_name" },
+        { "location": "header", "type": "insert", "field": "company_name" },
+        { "location": "clause_1", "type": "insert", "field": "company_name" },
+        { "location": "signature_block", "type": "insert", "field": "company_name" },
+        { "location": "document_naming", "type": "insert", "field": "company_name" }
+      ]
+    },
+    {
+      "promptId": 5,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "jurisdiction" },
+        { "location": "clause_26", "type": "conditional", "field": "governing_law" }
+      ]
+    },
+    {
+      "promptId": 6,
+      "targets": [
+        { "location": "clause_26_1", "type": "insert", "field": "governing_law" },
+        { "location": "clause_26_2", "type": "insert", "field": "jurisdiction_clause" }
+      ]
+    },
+    {
+      "promptId": 7,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "company_number" }
+      ]
+    },
+    {
+      "promptId": 8,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "company_address" },
+        { "location": "schedule_6", "type": "insert", "field": "registered_office" }
+      ]
+    },
+    {
+      "promptId": 9,
+      "targets": [
+        { "location": "clause_1_1n", "type": "insert", "field": "funding_round" },
+        { "location": "document_naming", "type": "insert", "field": "round_type" },
+        { "location": "recitals", "type": "insert", "field": "investment_round" }
+      ]
+    },
+    {
+      "promptId": 10,
+      "targets": [
+        { "location": "clause_1_1n", "type": "insert", "field": "closing_amount" },
+        { "location": "schedule_2", "type": "calculated", "field": "total_investment" },
+        { "location": "recitals", "type": "insert", "field": "investment_amount" }
+      ]
+    },
+    {
+      "promptId": 11,
+      "targets": [
+        { "location": "clause_1_1n", "type": "insert", "field": "additional_amount" },
+        { "location": "clause_2", "type": "conditional", "field": "open_round" }
+      ]
+    },
+    {
+      "promptId": 12,
+      "targets": [
+        { "location": "parties", "type": "conditional", "field": "founder_count" },
+        { "location": "schedule_1", "type": "conditional", "field": "founder_rows" },
+        { "location": "signature_block", "type": "conditional", "field": "founder_signatures" }
+      ]
+    },
+    {
+      "promptId": 13,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "founder_1_name" },
+        { "location": "schedule_1", "type": "insert", "field": "founder_1_name" },
+        { "location": "signature_block", "type": "insert", "field": "founder_1_name" }
+      ]
+    },
+    {
+      "promptId": 14,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "founder_1_address" },
+        { "location": "schedule_1", "type": "insert", "field": "founder_1_address" }
+      ]
+    },
+    {
+      "promptId": 15,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "founder_2_name" },
+        { "location": "schedule_1", "type": "insert", "field": "founder_2_name" },
+        { "location": "signature_block", "type": "insert", "field": "founder_2_name" }
+      ]
+    },
+    {
+      "promptId": 16,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "founder_2_address" },
+        { "location": "schedule_1", "type": "insert", "field": "founder_2_address" }
+      ]
+    },
+    {
+      "promptId": 17,
+      "targets": [
+        { "location": "parties", "type": "conditional", "field": "investor_count" },
+        { "location": "schedule_2", "type": "conditional", "field": "investor_rows" },
+        { "location": "signature_block", "type": "conditional", "field": "investor_signatures" }
+      ]
+    },
+    {
+      "promptId": 18,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "investor_1_name" },
+        { "location": "schedule_2", "type": "insert", "field": "investor_1_name" },
+        { "location": "signature_block", "type": "insert", "field": "investor_1_name" }
+      ]
+    },
+    {
+      "promptId": 19,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "investor_1_address" },
+        { "location": "schedule_2", "type": "insert", "field": "investor_1_address" }
+      ]
+    },
+    {
+      "promptId": 20,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "investor_2_name" },
+        { "location": "schedule_2", "type": "insert", "field": "investor_2_name" },
+        { "location": "signature_block", "type": "insert", "field": "investor_2_name" }
+      ]
+    },
+    {
+      "promptId": 21,
+      "targets": [
+        { "location": "parties", "type": "insert", "field": "investor_2_address" },
+        { "location": "schedule_2", "type": "insert", "field": "investor_2_address" }
+      ]
+    },
+    {
+      "promptId": 22,
+      "targets": [
+        { "location": "schedule_1", "type": "insert", "field": "founder_share_type" },
+        { "location": "clause_1_1", "type": "conditional", "field": "share_class_definition" }
+      ]
+    },
+    {
+      "promptId": 23,
+      "targets": [
+        { "location": "schedule_1", "type": "insert", "field": "founder_1_shares" }
+      ]
+    },
+    {
+      "promptId": 24,
+      "targets": [
+        { "location": "schedule_1", "type": "insert", "field": "founder_1_vesting" }
+      ]
+    },
+    {
+      "promptId": 25,
+      "targets": [
+        { "location": "schedule_1", "type": "insert", "field": "founder_1_cliff" }
+      ]
+    },
+    {
+      "promptId": 26,
+      "targets": [
+        { "location": "schedule_1", "type": "insert", "field": "founder_2_shares" }
+      ]
+    },
+    {
+      "promptId": 27,
+      "targets": [
+        { "location": "schedule_1", "type": "insert", "field": "founder_2_vesting" }
+      ]
+    },
+    {
+      "promptId": 28,
+      "targets": [
+        { "location": "schedule_1", "type": "insert", "field": "founder_2_cliff" }
+      ]
+    },
+    {
+      "promptId": 29,
+      "targets": [
+        { "location": "clause_1_1m", "type": "conditional", "field": "investor_share_type" },
+        { "location": "clause_1_1o", "type": "conditional", "field": "preferred_share_definition" },
+        { "location": "clause_1_1p", "type": "conditional", "field": "safe_note_definition" },
+        { "location": "clause_2_3", "type": "conditional", "field": "share_rights" },
+        { "location": "clause_9_5d", "type": "conditional", "field": "conversion_rights" },
+        { "location": "schedule_2", "type": "insert", "field": "investor_share_type" }
+      ]
+    },
+    {
+      "promptId": 30,
+      "targets": [
+        { "location": "schedule_2", "type": "insert", "field": "price_per_share" },
+        { "location": "clause_1_1", "type": "insert", "field": "share_price_definition" }
+      ]
+    },
+    {
+      "promptId": 31,
+      "targets": [
+        { "location": "schedule_2", "type": "insert", "field": "investor_1_amount" },
+        { "location": "schedule_2", "type": "calculated", "field": "investor_1_shares" }
+      ]
+    },
+    {
+      "promptId": 32,
+      "targets": [
+        { "location": "schedule_2", "type": "insert", "field": "investor_2_amount" },
+        { "location": "schedule_2", "type": "calculated", "field": "investor_2_shares" }
+      ]
+    },
+    {
+      "promptId": 33,
+      "targets": [
+        { "location": "clause_2_3a", "type": "variant", "field": "liquidation_preference_definition" },
+        { "location": "clause_12_1", "type": "variant", "field": "liquidation_preference_amount" },
+        { "location": "clause_12_2", "type": "variant", "field": "liquidation_distribution" },
+        { "location": "clause_12_3", "type": "variant", "field": "liquidation_participation" },
+        { "location": "clause_12_4", "type": "variant", "field": "liquidation_ranking" }
+      ]
+    },
+    {
+      "promptId": 34,
+      "targets": [
+        { "location": "clause_13_1", "type": "variant", "field": "anti_dilution_type" },
+        { "location": "clause_13_2", "type": "variant", "field": "anti_dilution_formula" },
+        { "location": "clause_13_3", "type": "variant", "field": "anti_dilution_exceptions" },
+        { "location": "schedule_4", "type": "conditional", "field": "anti_dilution_schedule" }
+      ]
+    },
+    {
+      "promptId": 35,
+      "targets": [
+        { "location": "clause_1_1i", "type": "conditional", "field": "esop_definition" },
+        { "location": "clause_5_2c", "type": "conditional", "field": "esop_reserved_matter" },
+        { "location": "clause_5_5", "type": "conditional", "field": "esop_approval" },
+        { "location": "clause_7", "type": "conditional", "field": "esop_clause" },
+        { "location": "clause_9_5e", "type": "conditional", "field": "esop_pre_emption" },
+        { "location": "clause_13_3a", "type": "conditional", "field": "esop_anti_dilution_exception" },
+        { "location": "schedule_6_1e", "type": "conditional", "field": "esop_completion_item" }
+      ]
+    },
+    {
+      "promptId": 36,
+      "targets": [
+        { "location": "clause_7", "type": "variant", "field": "esop_percentage" },
+        { "location": "clause_1_1i", "type": "variant", "field": "esop_pool_size" }
+      ]
+    },
+    {
+      "promptId": 37,
+      "targets": [
+        { "location": "clause_4_1", "type": "insert", "field": "total_directors" }
+      ]
+    },
+    {
+      "promptId": 38,
+      "targets": [
+        { "location": "clause_4_1a", "type": "insert", "field": "founder_directors_count" }
+      ]
+    },
+    {
+      "promptId": 39,
+      "targets": [
+        { "location": "schedule_6_clause_2", "type": "insert", "field": "founder_director_names" },
+        { "location": "clause_4_1a", "type": "insert", "field": "initial_founder_directors" }
+      ]
+    },
+    {
+      "promptId": 40,
+      "targets": [
+        { "location": "clause_4_1b", "type": "insert", "field": "investor_directors_count" }
+      ]
+    },
+    {
+      "promptId": 41,
+      "targets": [
+        { "location": "schedule_6_clause_3", "type": "insert", "field": "investor_director_names" },
+        { "location": "clause_4_1b", "type": "insert", "field": "initial_investor_directors" }
+      ]
+    },
+    {
+      "promptId": 42,
+      "targets": [
+        { "location": "clause_4_1c", "type": "conditional", "field": "independent_director" }
+      ]
+    },
+    {
+      "promptId": 43,
+      "targets": [
+        { "location": "clause_4_2a", "type": "variant", "field": "board_meeting_frequency" }
+      ]
+    },
+    {
+      "promptId": 44,
+      "targets": [
+        { "location": "clause_4_2a", "type": "variant", "field": "investor_approval_rights" }
+      ]
+    },
+    {
+      "promptId": 45,
+      "targets": [
+        { "location": "clause_4_2a", "type": "variant", "field": "information_rights_board" },
+        { "location": "clause_4_3", "type": "variant", "field": "information_rights_detail" }
+      ]
+    },
+    {
+      "promptId": 46,
+      "targets": [
+        { "location": "clause_5", "type": "variant", "field": "reserved_matters_list" },
+        { "location": "clause_5_1", "type": "variant", "field": "reserved_matters_board" },
+        { "location": "clause_5_2", "type": "variant", "field": "reserved_matters_shareholders" }
+      ]
+    },
+    {
+      "promptId": 47,
+      "targets": [
+        { "location": "clause_18_1", "type": "variant", "field": "vc_amendments_clause" }
+      ]
+    }
+  ]
+}

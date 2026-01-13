@@ -1,0 +1,135 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "section": "clauses_16_to_20",
+  "clauses": [
+    {
+      "id": "clause_16",
+      "number": "16",
+      "title": "DISPUTE RESOLUTION",
+      "subClauses": [
+        {
+          "id": "clause_16_1",
+          "number": "16.1",
+          "title": "Good Faith Discussions",
+          "content": "If a dispute arises, the Parties shall first attempt in good faith to resolve it through discussions between senior executives."
+        },
+        {
+          "id": "clause_16_2",
+          "number": "16.2",
+          "title": "Mediation",
+          "content": "If not resolved within 30 Business Days, the dispute must be submitted to mediation administered by the Centre for Effective Dispute Resolution (or another recognised provider approved by the Board)."
+        },
+        {
+          "id": "clause_16_3",
+          "number": "16.3",
+          "title": "Arbitration Option",
+          "content": "If mediation fails, the dispute shall be resolved by the courts of England & Wales, unless the Parties agree that it shall instead be referred to LCIA arbitration (with one arbitrator, London seat, English law)."
+        },
+        {
+          "id": "clause_16_4",
+          "number": "16.4",
+          "title": "Continuing Obligations",
+          "content": "The commencement or continuation of any dispute resolution process under this Agreement does not relieve any Party of its obligation to continue to perform its respective duties and responsibilities under this Agreement.",
+          "additionalParagraphs": [
+            "Each Party must continue to comply with, and must not suspend, delay, or withhold performance of, any of its obligations during the dispute resolution process, unless:",
+            "(a) such performance is the subject of the Dispute and cannot reasonably be continued; or",
+            "(b) the Parties agree otherwise in writing; or",
+            "(c) a court or tribunal of competent jurisdiction orders otherwise."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clause_17",
+      "number": "17",
+      "title": "SEVERABILITY",
+      "sectionHeader": "GENERAL PROVISIONS",
+      "subClauses": [
+        {
+          "id": "clause_17_1",
+          "number": "17.1",
+          "content": "If any provision of this Agreement is or becomes invalid, unlawful or unenforceable in any respect, the validity and enforceability of the remaining provisions shall not be affected."
+        },
+        {
+          "id": "clause_17_2",
+          "number": "17.2",
+          "content": "If any provision is found to be invalid or unenforceable, the Parties shall negotiate in good faith to replace it with a valid and enforceable provision that reflects the original intent of the Parties as closely as possible."
+        }
+      ]
+    },
+    {
+      "id": "clause_18",
+      "number": "18",
+      "title": "VARIATIONS AND AMENDMENTS",
+      "isVariable": true,
+      "variantKey": "vc_amendments",
+      "subClauses": [
+        {
+          "id": "clause_18_1",
+          "number": "18.1",
+          "content": "No variation, amendment or modification of this Agreement shall be effective unless it is in writing and signed by:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "the Company;"
+            },
+            {
+              "marker": "(b)",
+              "content": "the Founders holding a majority of the Founder Shares; and"
+            },
+            {
+              "marker": "(c)",
+              "content": "the Investor Majority."
+            }
+          ],
+          "additionalParagraph": "{variant_vc_amendments_clause}"
+        },
+        {
+          "id": "clause_18_2",
+          "number": "18.2",
+          "content": "No purported variation or amendment that is not made in accordance with Clause 18.1 shall be valid or binding."
+        }
+      ]
+    },
+    {
+      "id": "clause_19",
+      "number": "19",
+      "title": "ASSIGNMENT",
+      "subClauses": [
+        {
+          "id": "clause_19_1",
+          "number": "19.1",
+          "content": "Except as expressly permitted under this Agreement, no Party may assign, transfer, declare a trust over or otherwise deal with any of its rights or obligations under this Agreement without the prior written consent of the Board and the Investor Majority."
+        },
+        {
+          "id": "clause_19_2",
+          "number": "19.2",
+          "content": "This Agreement shall bind and benefit each Party's permitted successors and assigns."
+        }
+      ]
+    },
+    {
+      "id": "clause_20",
+      "number": "20",
+      "title": "ENTIRE AGREEMENT",
+      "subClauses": [
+        {
+          "id": "clause_20_1",
+          "number": "20.1",
+          "content": "This Agreement (including the Schedules and any Deed of Adherence) constitutes the entire agreement between the Parties relating to its subject matter and supersedes all prior negotiations, understandings and arrangements."
+        },
+        {
+          "id": "clause_20_2",
+          "number": "20.2",
+          "content": "Each Party acknowledges that it has not relied upon any statement, representation, warranty or understanding other than as expressly set out in this Agreement, and waives any rights and remedies arising from any such statement or representation not expressly included."
+        },
+        {
+          "id": "clause_20_3",
+          "number": "20.3",
+          "content": "Nothing in this Clause 20 limits liability for fraud or fraudulent misrepresentation."
+        }
+      ]
+    }
+  ]
+}

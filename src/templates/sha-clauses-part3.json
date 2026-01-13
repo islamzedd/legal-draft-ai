@@ -1,0 +1,307 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "section": "clauses_10_to_15",
+  "clauses": [
+    {
+      "id": "clause_10",
+      "number": "10",
+      "title": "TAG-ALONG RIGHTS",
+      "subClauses": [
+        {
+          "id": "clause_10_1",
+          "number": "10.1",
+          "title": "Trigger Event",
+          "content": "If Shareholders holding more than 50% (the \"Selling Majority\") agree to transfer Shares to a bona fide third-party buyer (the \"Proposed Buyer\"), they must procure that the Proposed Buyer makes an offer to purchase all other Shareholders' Shares on the same terms."
+        },
+        {
+          "id": "clause_10_2",
+          "number": "10.2",
+          "title": "Tag Notice",
+          "content": "The Selling Majority must deliver a notice (\"Tag-Along Notice\") to all other Shareholders, specifying:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "That the notice is a Tag-Along Notice under this Clause;"
+            },
+            {
+              "marker": "(b)",
+              "content": "the identity of the Proposed Buyer;"
+            },
+            {
+              "marker": "(c)",
+              "content": "the price and terms;"
+            },
+            {
+              "marker": "(d)",
+              "content": "the number of Shares to be acquired;"
+            },
+            {
+              "marker": "(e)",
+              "content": "the proposed completion date (minimum 20 Business Days from the Tag-Along Notice); and"
+            },
+            {
+              "marker": "(f)",
+              "content": "the warranties required by the buyer from selling Shareholders."
+            }
+          ]
+        },
+        {
+          "id": "clause_10_3",
+          "number": "10.3",
+          "title": "Election to Participate",
+          "content": "Shareholders wishing to participate must notify the Selling Majority within 15 Business Days, stating the number of Shares they wish to sell."
+        },
+        {
+          "id": "clause_10_4",
+          "number": "10.4",
+          "title": "Completion",
+          "content": "The Selling Majority shall procure that the Proposed Buyer purchases the relevant Shares from all electing Shareholders on the same date and terms."
+        },
+        {
+          "id": "clause_10_5",
+          "number": "10.5",
+          "title": "Breach",
+          "content": "Any transfer by the Selling Majority that does not comply with this Clause shall be void, and the Board shall not register it."
+        }
+      ]
+    },
+    {
+      "id": "clause_11",
+      "number": "11",
+      "title": "DRAG-ALONG RIGHTS",
+      "subClauses": [
+        {
+          "id": "clause_11_1",
+          "number": "11.1",
+          "title": "Trigger Event",
+          "content": "If Shareholders holding more than 50% (the \"Drag Majority\") agree to sell their Shares to a bona fide third-party buyer (the \"Proposed Buyer\"), they may require all other Shareholders to sell their Shares on the same terms by issuing a Drag Notice under Clause 11.2."
+        },
+        {
+          "id": "clause_11_2",
+          "number": "11.2",
+          "title": "Drag Notice",
+          "content": "The Drag Majority shall deliver a notice (\"Drag Notice\") to all other Shareholders specifying:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "that the notice is a Drag Notice under this Clause;"
+            },
+            {
+              "marker": "(b)",
+              "content": "the identity of the Proposed Buyer;"
+            },
+            {
+              "marker": "(c)",
+              "content": "the price and terms;"
+            },
+            {
+              "marker": "(d)",
+              "content": "the date for completion (minimum 20 Business Days from the Drag Notice); and"
+            },
+            {
+              "marker": "(e)",
+              "content": "the warranties required by the buyer from selling Shareholders, which shall not exceed warranties as to title, capacity and authority."
+            }
+          ]
+        },
+        {
+          "id": "clause_11_3",
+          "number": "11.3",
+          "title": "Shareholder Obligations",
+          "content": "Dragged Shareholders must:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "sell their Shares on the terms specified;"
+            },
+            {
+              "marker": "(b)",
+              "content": "provide limited warranties as to title, capacity and authority only; and"
+            },
+            {
+              "marker": "(c)",
+              "content": "execute all documents reasonably required."
+            }
+          ]
+        },
+        {
+          "id": "clause_11_4",
+          "number": "11.4",
+          "title": "Completion and Default",
+          "content": "If any Shareholder fails to comply, the Drag Majority may appoint the Company as attorney to execute transfer documents and hold the consideration on trust."
+        }
+      ]
+    },
+    {
+      "id": "clause_12",
+      "number": "12",
+      "title": "LIQUIDATION PREFERENCE",
+      "isConditional": true,
+      "conditionalOn": "has_liquidation_preference",
+      "isVariable": true,
+      "variantKey": "liquidation_preference",
+      "subClauses": [
+        {
+          "id": "clause_12_1",
+          "number": "12.1",
+          "title": "Distribution Waterfall upon Liquidation Event",
+          "content": "On a Liquidation Event, as between all Shareholders, the proceeds of the Liquidation Event shall be applied by the Company:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "First, each holder of Preferred Shares receives an amount equal to {variant_liquidation_multiplier} their original investment in Preferred Shares."
+            },
+            {
+              "marker": "(b)",
+              "content": "Second, any remaining proceeds are distributed among Ordinary Shareholders pro rata."
+            }
+          ]
+        },
+        {
+          "id": "clause_12_3",
+          "number": "12.3",
+          "title": "Non-Participating Preference",
+          "content": "The liquidation preference is non-participating unless otherwise agreed."
+        },
+        {
+          "id": "clause_12_4",
+          "number": "12.4",
+          "title": "Conversion Option",
+          "content": "Preferred Shareholders may elect to convert to Ordinary Shares before the Liquidation Event if doing so yields a higher return."
+        }
+      ]
+    },
+    {
+      "id": "clause_13",
+      "number": "13",
+      "title": "ANTI-DILUTION PROTECTION",
+      "isConditional": true,
+      "conditionalOn": "has_anti_dilution",
+      "isVariable": true,
+      "variantKey": "anti_dilution",
+      "subClauses": [
+        {
+          "id": "clause_13_1",
+          "number": "13.1",
+          "title": "Trigger Event",
+          "content": "Anti-dilution protection pursuant to this Clause applies if the Company issues Shares at a price per share lower than the price originally paid for the Preferred Shares (a \"Down Round\")."
+        },
+        {
+          "id": "clause_13_2",
+          "number": "13.2",
+          "title": "Weighted-Average Adjustment",
+          "content": "Upon a Down Round, the conversion price of Preferred Shares shall adjust using the formula in Schedule 4."
+        },
+        {
+          "id": "clause_13_3",
+          "number": "13.3",
+          "title": "Excluded Issuances",
+          "content": "The following issuances do not trigger anti-dilution:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "ESOP grants;",
+              "isConditional": true,
+              "conditionalOn": "has_esop"
+            },
+            {
+              "marker": "(b)",
+              "content": "Shares issued on conversion of existing shares;"
+            },
+            {
+              "marker": "(c)",
+              "content": "Shares issued under approved acquisition arrangements;"
+            },
+            {
+              "marker": "(d)",
+              "content": "Shares issued under debt financing arrangements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clause_14",
+      "number": "14",
+      "title": "CONFIDENTIALITY",
+      "subClauses": [
+        {
+          "id": "clause_14_1",
+          "number": "14.1",
+          "title": "Obligations",
+          "content": "Each Shareholder shall keep all Confidential Information strictly confidential and shall not disclose it to any third party except as permitted below."
+        },
+        {
+          "id": "clause_14_2",
+          "number": "14.2",
+          "title": "Permitted Disclosures",
+          "content": "Disclosure is permitted:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "as required by law or a regulatory authority;"
+            },
+            {
+              "marker": "(b)",
+              "content": "to professional advisers bound by confidentiality;"
+            },
+            {
+              "marker": "(c)",
+              "content": "to potential financiers or investors subject to confidentiality undertakings;"
+            },
+            {
+              "marker": "(d)",
+              "content": "where the information enters the public domain through no fault of the disclosing Shareholder."
+            }
+          ]
+        },
+        {
+          "id": "clause_14_3",
+          "number": "14.3",
+          "title": "Survival",
+          "content": "These obligations survive termination of this Agreement for {variant_confidentiality_survival} years."
+        }
+      ]
+    },
+    {
+      "id": "clause_15",
+      "number": "15",
+      "title": "NON-COMPETE AND NON-SOLICITATION",
+      "subClauses": [
+        {
+          "id": "clause_15_1",
+          "number": "15.1",
+          "title": "Non-Compete",
+          "content": "For {variant_non_compete_period} months after a Founder ceases involvement, they shall not, within the direct core market of the Company / the UK / in any market where the Company has material activity, engage or be involved in any business competing with the Company."
+        },
+        {
+          "id": "clause_15_2",
+          "number": "15.2",
+          "title": "Non-Solicitation",
+          "content": "For {variant_non_solicitation_period} months, a leaving Founder shall not:",
+          "items": [
+            {
+              "marker": "(a)",
+              "content": "solicit or entice away customers or clients of the Company;"
+            },
+            {
+              "marker": "(b)",
+              "content": "solicit suppliers of the Company;"
+            },
+            {
+              "marker": "(c)",
+              "content": "solicit or hire any employee or consultant of the Company."
+            }
+          ]
+        },
+        {
+          "id": "clause_15_3",
+          "number": "15.3",
+          "title": "Reasonableness",
+          "content": "The restrictions are considered reasonable and necessary for protection of the Company's legitimate business interests."
+        }
+      ]
+    }
+  ]
+}

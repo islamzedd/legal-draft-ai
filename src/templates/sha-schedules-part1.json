@@ -1,0 +1,142 @@
+{
+  "version": "1.0",
+  "documentType": "SHA",
+  "section": "schedules_1_to_3",
+  "schedules": [
+    {
+      "id": "schedule_1",
+      "number": 1,
+      "title": "FOUNDERS",
+      "type": "table",
+      "isDynamic": true,
+      "loopKey": "founders",
+      "columns": [
+        { "key": "name", "header": "Name", "width": "20%" },
+        { "key": "address", "header": "Address", "width": "25%" },
+        { "key": "shares", "header": "No. Shares", "width": "12%" },
+        { "key": "class", "header": "Class", "width": "15%" },
+        { "key": "vesting_period", "header": "Vesting Period", "width": "14%" },
+        { "key": "vesting_cliff", "header": "Initial Vesting Cliff", "width": "14%" }
+      ],
+      "rowTemplate": {
+        "name": "{founder_name}",
+        "address": "{founder_address}",
+        "shares": "{founder_shares}",
+        "class": "{founder_share_class}",
+        "vesting_period": "{founder_vesting_period}",
+        "vesting_cliff": "{founder_vesting_cliff}"
+      }
+    },
+    {
+      "id": "schedule_2",
+      "number": 2,
+      "title": "INVESTORS",
+      "type": "table",
+      "isDynamic": true,
+      "loopKey": "investors",
+      "columns": [
+        { "key": "name", "header": "Name", "width": "18%" },
+        { "key": "address", "header": "Address", "width": "22%" },
+        { "key": "shares", "header": "No. Shares", "width": "12%" },
+        { "key": "price_per_share", "header": "Price per Share", "width": "14%" },
+        { "key": "class", "header": "Class", "width": "16%" },
+        { "key": "total_subscription", "header": "Total Subscription", "width": "18%" }
+      ],
+      "rowTemplate": {
+        "name": "{investor_name}",
+        "address": "{investor_address}",
+        "shares": "{investor_shares}",
+        "price_per_share": "£{price_per_share}",
+        "class": "{investor_share_class}",
+        "total_subscription": "£{investor_subscription}"
+      }
+    },
+    {
+      "id": "schedule_3",
+      "number": 3,
+      "title": "WARRANTIES",
+      "type": "content",
+      "sections": [
+        {
+          "id": "warranty_1",
+          "number": "1",
+          "title": "Corporate Warranties",
+          "items": [
+            {
+              "number": "1.1",
+              "content": "The Company is duly incorporated and validly existing under English law."
+            },
+            {
+              "number": "1.2",
+              "content": "The Company has the requisite power and authority to own its assets and conduct its business."
+            },
+            {
+              "number": "1.3",
+              "content": "The Founders lawfully own their Shares, free from encumbrances."
+            }
+          ]
+        },
+        {
+          "id": "warranty_2",
+          "number": "2",
+          "title": "Financial Warranties",
+          "items": [
+            {
+              "number": "2.1",
+              "content": "The accounts of the Company are accurate in all material respects and prepared in accordance with applicable accounting standards."
+            },
+            {
+              "number": "2.2",
+              "content": "The Company has no undisclosed liabilities in excess of £100,000."
+            }
+          ]
+        },
+        {
+          "id": "warranty_3",
+          "number": "3",
+          "title": "Litigation and Compliance Warranties",
+          "items": [
+            {
+              "number": "3.1",
+              "content": "Neither the Company nor the Founders are involved in any material litigation."
+            },
+            {
+              "number": "3.2",
+              "content": "The Company has complied with all applicable laws, including data protection and tax laws."
+            }
+          ]
+        },
+        {
+          "id": "warranty_4",
+          "number": "4",
+          "title": "IP and Technology Warranties",
+          "items": [
+            {
+              "number": "4.1",
+              "content": "The Company owns or has valid licences to use all IP required for its business."
+            },
+            {
+              "number": "4.2",
+              "content": "No IP used by the Company infringes any third-party rights."
+            }
+          ]
+        },
+        {
+          "id": "warranty_5",
+          "number": "5",
+          "title": "Employment Warranties",
+          "items": [
+            {
+              "number": "5.1",
+              "content": "The Company has complied with all employment laws."
+            },
+            {
+              "number": "5.2",
+              "content": "There are no outstanding employment disputes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
